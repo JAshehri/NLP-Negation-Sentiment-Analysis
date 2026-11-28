@@ -1,4 +1,4 @@
-# ARTI 501 — Review candidate files (NOT yet approved annotations)
+# ARTI 501 - Review candidate files (NOT yet approved annotations)
 
 All source IDs and original review texts are preserved. These are AI-proposed annotations, **not student/human-reviewed gold labels**. Students must independently verify and set `annotation_status=Reviewed` only after reviewing each record. The notebook's validation step still determines which records are accepted.
 
