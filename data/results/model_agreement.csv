@@ -1,0 +1,5 @@
+﻿outcome,Reviews,Share (%)
+Both correct,443,73.1
+Only VADER correct,31,5.12
+Only DistilBERT correct,115,18.98
+Both wrong,17,2.81

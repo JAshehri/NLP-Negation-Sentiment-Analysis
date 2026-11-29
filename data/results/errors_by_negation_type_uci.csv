@@ -1,0 +1,4 @@
+﻿review_negation_type,Reviews,VADER_errors,DistilBERT_errors,VADER error rate (%),DistilBERT error rate (%)
+Direct Negation,2,0,1,0.0,50.0
+Negation of Negative Expressions,4,0,0,0.0,0.0
+Longer-Scope Negation,5,2,1,40.0,20.0

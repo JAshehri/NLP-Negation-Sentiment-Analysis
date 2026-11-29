@@ -1,0 +1,4 @@
+﻿Partition,Reviews,Percentage,Negative,Positive
+train,2097,69.9,1057,1040
+development,297,9.9,144,153
+test,606,20.2,299,307

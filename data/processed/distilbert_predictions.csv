@@ -1,0 +1,607 @@
+﻿review_id,review_text,sentiment,source,negation_cue_count,contains_negation,duplicate_group,distilbert_prediction,distilbert_prob_positive,distilbert_confidence,distilbert_label
+REV_0010,What a waste of money and time!.,0,Amazon,0,False,what a waste of money and time!.,0,0.000229,0.999771,Negative
+REV_0012,He was very impressed when going from the original battery to the extended battery.,1,Amazon,0,False,he was very impressed when going from the original battery to the extended battery.,1,0.999624,0.999624,Positive
+REV_0013,If the two were seperated by a mere 5+ ft I started to notice excessive static and garbled sound from the headset.,0,Amazon,0,False,if the two were seperated by a mere 5+ ft i started to notice excessive static and garbled sound from the headset.,0,0.000317,0.999683,Negative
+REV_0018,So Far So Good!.,1,Amazon,0,False,so far so good!.,1,0.999841,0.999841,Positive
+REV_0019,Works great!.,1,Amazon,0,False,works great!.,1,0.999872,0.999872,Positive
+REV_0022,I bought this to use with my Kindle Fire and absolutely loved it!,1,Amazon,0,False,i bought this to use with my kindle fire and absolutely loved it!,1,0.999876,0.999876,Positive
+REV_0024,I have yet to run this new battery below two bars and that's three days without charging.,1,Amazon,1,True,i have yet to run this new battery below two bars and that's three days without charging.,0,0.006825,0.993175,Negative
+REV_0027,I've owned this phone for 7 months now and can say that it's the best mobile phone I've had.,1,Amazon,0,False,i've owned this phone for 7 months now and can say that it's the best mobile phone i've had.,1,0.999494,0.999494,Positive
+REV_0031,"This is a simple little phone to use, but the breakage is unacceptible.",0,Amazon,0,False,"this is a simple little phone to use, but the breakage is unacceptible.",0,0.003578,0.996422,Negative
+REV_0035,Car charger as well as AC charger are included to make sure you never run out of juice.Highy recommended,1,Amazon,1,True,car charger as well as ac charger are included to make sure you never run out of juice.highy recommended,1,0.999623,0.999623,Positive
+REV_0037,It has kept up very well.,1,Amazon,0,False,it has kept up very well.,1,0.999828,0.999828,Positive
+REV_0039,The case is great and works fine with the 680.,1,Amazon,0,False,the case is great and works fine with the 680.,1,0.99983,0.99983,Positive
+REV_0049,This case seems well made.,1,Amazon,0,False,this case seems well made.,1,0.99949,0.99949,Positive
+REV_0052,good protection and does not make phone too bulky.,1,Amazon,1,True,good protection and does not make phone too bulky.,1,0.99819,0.99819,Positive
+REV_0056,Everything about it is fine and reasonable for the price i.e.,1,Amazon,0,False,everything about it is fine and reasonable for the price i.e.,1,0.999342,0.999342,Positive
+REV_0058,I even dropped this phone into a stream and it was submerged for 15 seconds and it still works great!,1,Amazon,0,False,i even dropped this phone into a stream and it was submerged for 15 seconds and it still works great!,1,0.999594,0.999594,Positive
+REV_0060,The buttons for on and off are bad.,0,Amazon,0,False,the buttons for on and off are bad.,0,0.000229,0.999771,Negative
+REV_0068,It feels more comfortable than most headsets because I wear glasses and that gets in the way sometimes.,1,Amazon,0,False,it feels more comfortable than most headsets because i wear glasses and that gets in the way sometimes.,1,0.996223,0.996223,Positive
+REV_0070,This device is great in several situations:1.),1,Amazon,0,False,this device is great in several situations:1.),1,0.999579,0.999579,Positive
+REV_0075,This is a beautiful phone.,1,Amazon,0,False,this is a beautiful phone.,1,0.999736,0.999736,Positive
+REV_0084,The battery runs down quickly.,0,Amazon,0,False,the battery runs down quickly.,0,0.000232,0.999768,Negative
+REV_0090,The phone loads super!,1,Amazon,0,False,the phone loads super!,0,0.017798,0.982202,Negative
+REV_0098,I found this product to be waaay too big.,0,Amazon,0,False,i found this product to be waaay too big.,0,0.000206,0.999794,Negative
+REV_0100,I'm very disappointed with my decision.,0,Amazon,0,False,i'm very disappointed with my decision.,0,0.000235,0.999765,Negative
+REV_0105,I received my supposedly new motorola 375 and apparently there was not a match between the phone and the charger.,0,Amazon,1,True,i received my supposedly new motorola 375 and apparently there was not a match between the phone and the charger.,0,0.000279,0.999721,Negative
+REV_0112,This phone is slim and light and the display is beautiful.,1,Amazon,0,False,this phone is slim and light and the display is beautiful.,1,0.99977,0.99977,Positive
+REV_0116,The keyboard is a nice compromise between a full QWERTY and the basic cell phone number keypad.,1,Amazon,0,False,the keyboard is a nice compromise between a full qwerty and the basic cell phone number keypad.,1,0.976469,0.976469,Positive
+REV_0122,Could not get strong enough signal.,0,Amazon,1,True,could not get strong enough signal.,0,0.000228,0.999772,Negative
+REV_0125,Gets the job done.,1,Amazon,0,False,gets the job done.,1,0.999566,0.999566,Positive
+REV_0127,Basically the service was very bad.,0,Amazon,0,False,basically the service was very bad.,0,0.000184,0.999816,Negative
+REV_0128,it did not work in my cell phone plug i am very up set with the charger!.,0,Amazon,1,True,it did not work in my cell phone plug i am very up set with the charger!.,0,0.000298,0.999702,Negative
+REV_0130,The BT headset was such a disapoinment.,0,Amazon,0,False,the bt headset was such a disapoinment.,0,0.00035,0.99965,Negative
+REV_0149,Items stated as included from the description ARE NOT INCLUDED.,0,Amazon,1,True,items stated as included from the description are not included.,0,0.000831,0.99917,Negative
+REV_0152,"Audio Quality is poor, very poor.",0,Amazon,0,False,"audio quality is poor, very poor.",0,0.000194,0.999806,Negative
+REV_0158,This item is fantastic and works perfectly!,1,Amazon,0,False,this item is fantastic and works perfectly!,1,0.999874,0.999874,Positive
+REV_0161,"All I can do is whine on the Internet, so here it goes.The more I use the thing the less I like it.",0,Amazon,0,False,"all i can do is whine on the internet, so here it goes.the more i use the thing the less i like it.",0,0.001591,0.998409,Negative
+REV_0171,EXCELLENT SERVICE!!!!!!!!.,1,Amazon,0,False,excellent service!!!!!!!!.,1,0.999867,0.999867,Positive
+REV_0180,"If you like a loud buzzing to override all your conversations, then this phone is for you!",0,Amazon,0,False,"if you like a loud buzzing to override all your conversations, then this phone is for you!",0,0.142631,0.857369,Negative
+REV_0181,Don't buy this product.,0,Amazon,1,True,don't buy this product.,0,0.004315,0.995685,Negative
+REV_0186,Incredible!.,1,Amazon,0,False,incredible!.,1,0.999878,0.999878,Positive
+REV_0188,Great phone!.,1,Amazon,0,False,great phone!.,1,0.999848,0.999848,Positive
+REV_0190,"But when I check voice mail at night, the keypad backlight turns off a few seconds into the first message, and then I'm lost.",0,Amazon,0,False,"but when i check voice mail at night, the keypad backlight turns off a few seconds into the first message, and then i'm lost.",0,0.000326,0.999674,Negative
+REV_0195,Not impressed.,0,Amazon,1,True,not impressed.,0,0.000395,0.999605,Negative
+REV_0196,"Light weight, I hardly notice it is there.",1,Amazon,1,True,"light weight, i hardly notice it is there.",1,0.928312,0.928312,Positive
+REV_0198,Bad Choice.,0,Amazon,0,False,bad choice.,0,0.000198,0.999802,Negative
+REV_0204,The best electronics of the available FM Transmitters.,1,Amazon,0,False,the best electronics of the available fm transmitters.,1,0.999777,0.999777,Positive
+REV_0210,We are sending it back.,0,Amazon,0,False,we are sending it back.,0,0.030289,0.969711,Negative
+REV_0219,WORST PHONE EVER.,0,Amazon,0,False,worst phone ever.,0,0.000216,0.999784,Negative
+REV_0222,It's kind of embarrassing to use because of how it looks and mostly it's embarrassing how child-like the company is.,0,Amazon,0,False,it's kind of embarrassing to use because of how it looks and mostly it's embarrassing how child-like the company is.,0,0.000277,0.999723,Negative
+REV_0223,"Simple, lightweight and great fit.",1,Amazon,0,False,"simple, lightweight and great fit.",1,0.999858,0.999858,Positive
+REV_0228,I'm a bit disappointed.,0,Amazon,0,False,i'm a bit disappointed.,0,0.000274,0.999726,Negative
+REV_0233,Don't waste your $$$ on this one.,0,Amazon,1,True,don't waste your $$$ on this one.,0,0.084643,0.915357,Negative
+REV_0235,Really pleased with this product so far.,1,Amazon,0,False,really pleased with this product so far.,1,0.999856,0.999856,Positive
+REV_0242,the phone was unusable and was not new.,0,Amazon,1,True,the phone was unusable and was not new.,0,0.000303,0.999696,Negative
+REV_0249,Internet is excrutiatingly slow.,0,Amazon,0,False,internet is excrutiatingly slow.,0,0.000274,0.999726,Negative
+REV_0268,It's a great item.,1,Amazon,0,False,it's a great item.,1,0.999886,0.999886,Positive
+REV_0273,Unreliable - I'm giving up.,0,Amazon,0,False,unreliable - i'm giving up.,0,0.000527,0.999473,Negative
+REV_0277,I wasted my little money with this earpiece.,0,Amazon,0,False,i wasted my little money with this earpiece.,0,0.000211,0.999789,Negative
+REV_0278,Very good phone.,1,Amazon,0,False,very good phone.,1,0.999866,0.999866,Positive
+REV_0284,I am very impressed with this headset from Plantronics.,1,Amazon,0,False,i am very impressed with this headset from plantronics.,1,0.999739,0.999739,Positive
+REV_0286,Great phone!.,1,Amazon,0,False,great phone!.,1,0.999848,0.999848,Positive
+REV_0287,I wouldn't recommend buying this product.,0,Amazon,1,True,i wouldn't recommend buying this product.,0,0.061968,0.938032,Negative
+REV_0288,Piece of Junk.,0,Amazon,0,False,piece of junk.,0,0.000203,0.999797,Negative
+REV_0291,Great Phone.,1,Amazon,0,False,great phone.,1,0.999804,0.999804,Positive
+REV_0294,DO NOT PURCHASE THIS PHONE.,0,Amazon,1,True,do not purchase this phone.,0,0.000441,0.999559,Negative
+REV_0295,The voice recognition thru the handset is excellent.,1,Amazon,0,False,the voice recognition thru the handset is excellent.,1,0.999811,0.999811,Positive
+REV_0303,Someone shouldve invented this sooner.,1,Amazon,0,False,someone shouldve invented this sooner.,0,0.001201,0.998799,Negative
+REV_0304,Good price.,1,Amazon,0,False,good price.,1,0.999851,0.999851,Positive
+REV_0308,"As many people complained, I found this headset's microphone was very weak.",0,Amazon,0,False,"as many people complained, i found this headset's microphone was very weak.",0,0.000224,0.999776,Negative
+REV_0309,My 5-year old Nokia 2160 from Tracfone holds the charge a lot better than this.,0,Amazon,0,False,my 5-year old nokia 2160 from tracfone holds the charge a lot better than this.,1,0.998495,0.998495,Positive
+REV_0313,Also its slim enough to fit into my alarm clock docking station without removing the case.,1,Amazon,1,True,also its slim enough to fit into my alarm clock docking station without removing the case.,0,0.027592,0.972408,Negative
+REV_0316,It's uncomfortable and the sound quality is quite poor compared with the phone (Razr) or with my previous wired headset (that plugged into an LG).,0,Amazon,0,False,it's uncomfortable and the sound quality is quite poor compared with the phone (razr) or with my previous wired headset (that plugged into an lg).,0,0.000197,0.999804,Negative
+REV_0321,I am also very happy with the price.,1,Amazon,0,False,i am also very happy with the price.,1,0.999878,0.999878,Positive
+REV_0348,Good audio quality.,1,Amazon,0,False,good audio quality.,1,0.999854,0.999854,Positive
+REV_0360,"The microphone also works well, but (according to people I have called) it applifies everything.",1,Amazon,0,False,"the microphone also works well, but (according to people i have called) it applifies everything.",1,0.999565,0.999565,Positive
+REV_0362,"Also, if your phone is dropped, this case is not going to save it, specially when dropped face down.",0,Amazon,1,True,"also, if your phone is dropped, this case is not going to save it, specially when dropped face down.",0,0.000508,0.999491,Negative
+REV_0366,awesome device.,1,Amazon,0,False,awesome device.,1,0.999873,0.999873,Positive
+REV_0369,Love This Phone.,1,Amazon,0,False,love this phone.,1,0.999806,0.999806,Positive
+REV_0371,"I'll be drivng along, and my headset starts ringing for no reason.",0,Amazon,1,True,"i'll be drivng along, and my headset starts ringing for no reason.",0,0.000253,0.999746,Negative
+REV_0375,Not a good item.. It worked for a while then started having problems in my auto reverse tape player.,0,Amazon,1,True,not a good item.. it worked for a while then started having problems in my auto reverse tape player.,0,0.000194,0.999806,Negative
+REV_0376,This is so embarassing and also my ears hurt if I try to push the ear plug into my ear.,0,Amazon,0,False,this is so embarassing and also my ears hurt if i try to push the ear plug into my ear.,0,0.000767,0.999233,Negative
+REV_0379,"Clear Skype Calls, Long Battery Life, Long Range.",1,Amazon,0,False,"clear skype calls, long battery life, long range.",0,0.437486,0.562514,Negative
+REV_0385,Magical Help.,1,Amazon,0,False,magical help.,1,0.99919,0.99919,Positive
+REV_0390,The company shipped my product very promptly and it works well.,1,Amazon,0,False,the company shipped my product very promptly and it works well.,1,0.999852,0.999852,Positive
+REV_0397,"Using all earpieces, left or right, this thing will not stay on my ear.",0,Amazon,1,True,"using all earpieces, left or right, this thing will not stay on my ear.",0,0.000294,0.999706,Negative
+REV_0398,Great product and price.,1,Amazon,0,False,great product and price.,1,0.999879,0.999879,Positive
+REV_0403,Excellent product for the price.,1,Amazon,0,False,excellent product for the price.,1,0.999858,0.999858,Positive
+REV_0410,I came over from Verizon because cingulair has nicer cell phones.... the first thing I noticed was the really bad service.,0,Amazon,0,False,i came over from verizon because cingulair has nicer cell phones.... the first thing i noticed was the really bad service.,0,0.001634,0.998366,Negative
+REV_0413,Jawbone Era is awesome too!,1,Amazon,0,False,jawbone era is awesome too!,1,0.999865,0.999865,Positive
+REV_0417,An Awesome New Look For Fall 2000!.,1,Amazon,0,False,an awesome new look for fall 2000!.,1,0.999866,0.999866,Positive
+REV_0426,"Overall, I am psyched to have a phone which has all my appointments and contacts in and gets great reception.",1,Amazon,0,False,"overall, i am psyched to have a phone which has all my appointments and contacts in and gets great reception.",1,0.999582,0.999582,Positive
+REV_0437,I wish I could return the unit and get back my money.,0,Amazon,0,False,i wish i could return the unit and get back my money.,0,0.000472,0.999528,Negative
+REV_0439,I used to talk on it for 1 - 1 1/2 hours and the battery would be literally drained and dying.,0,Amazon,0,False,i used to talk on it for 1 - 1 1/2 hours and the battery would be literally drained and dying.,0,0.000253,0.999747,Negative
+REV_0440,"If you don't find it, too bad, as again the unit comes with one earpad only.I would not recommend this to anyone.",0,Amazon,2,True,"if you don't find it, too bad, as again the unit comes with one earpad only.i would not recommend this to anyone.",0,0.003892,0.996108,Negative
+REV_0448,Very happy with this product.,1,Amazon,0,False,very happy with this product.,1,0.999875,0.999875,Positive
+REV_0450,There's really nothing bad I can say about this headset.,0,Amazon,1,True,there's really nothing bad i can say about this headset.,1,0.988603,0.988603,Positive
+REV_0451,"i'm glad i found this product on amazon it is hard to find, it wasn't high priced.",1,Amazon,1,True,"i'm glad i found this product on amazon it is hard to find, it wasn't high priced.",0,0.001417,0.998583,Negative
+REV_0452,Portable and it works.,1,Amazon,0,False,portable and it works.,1,0.9998,0.9998,Positive
+REV_0453,"My colleague & I now get great reception.A little expensive, but performance is great.",1,Amazon,0,False,"my colleague & i now get great reception.a little expensive, but performance is great.",1,0.999767,0.999767,Positive
+REV_0468,Very disappointed in AccessoryOne.,0,Amazon,0,False,very disappointed in accessoryone.,0,0.000234,0.999766,Negative
+REV_0470,"Looks great and is strong.""",1,Amazon,0,False,"looks great and is strong.""",1,0.999877,0.999877,Positive
+REV_0476,Very easy to use.,1,Amazon,0,False,very easy to use.,1,0.999356,0.999356,Positive
+REV_0478,The volume switch rocketed out of the unit to a destination unknown.,0,Amazon,0,False,the volume switch rocketed out of the unit to a destination unknown.,0,0.006913,0.993087,Negative
+REV_0483,"After charging overnight, these batteries work great.",1,Amazon,0,False,"after charging overnight, these batteries work great.",1,0.999632,0.999632,Positive
+REV_0485,I love this phone!.,1,Amazon,0,False,i love this phone!.,1,0.999824,0.999824,Positive
+REV_0486,A Disappointment.,0,Amazon,0,False,a disappointment.,0,0.000193,0.999807,Negative
+REV_0487,Its not user friendly.,0,Amazon,1,True,its not user friendly.,0,0.000546,0.999454,Negative
+REV_0492,"It is super charged up for use as a small hybrid palmtop/camera/cellphone, and excels in those roles.",1,Amazon,0,False,"it is super charged up for use as a small hybrid palmtop/camera/cellphone, and excels in those roles.",1,0.999357,0.999357,Positive
+REV_0495,Pretty piece of junk.,0,Amazon,0,False,pretty piece of junk.,0,0.000204,0.999796,Negative
+REV_0496,Plug was the wrong size.,0,Amazon,0,False,plug was the wrong size.,0,0.000452,0.999548,Negative
+REV_0497,Works as described.,1,Amazon,0,False,works as described.,1,0.999752,0.999752,Positive
+REV_0499,Bad Purchase.,0,Amazon,0,False,bad purchase.,0,0.000219,0.999781,Negative
+REV_0501,"The bose noise cancelling is amazing, which is very important for a NYC commuter.",1,Amazon,0,False,"the bose noise cancelling is amazing, which is very important for a nyc commuter.",1,0.999498,0.999498,Positive
+REV_0503,Defective crap.,0,Amazon,0,False,defective crap.,0,0.000206,0.999794,Negative
+REV_0508,The holster that arrived did not match the photo in the ad.,0,Amazon,1,True,the holster that arrived did not match the photo in the ad.,0,0.00024,0.99976,Negative
+REV_0510,"As an earlier review noted, plug in this charger and nothing happens.",0,Amazon,1,True,"as an earlier review noted, plug in this charger and nothing happens.",0,0.000863,0.999137,Negative
+REV_0512,You never know if you pushed it hard enough or the right number of times for the function you want or not.,0,Amazon,2,True,you never know if you pushed it hard enough or the right number of times for the function you want or not.,0,0.004695,0.995305,Negative
+REV_0514,I got the aluminum case for my new Palm VX and it worked really well--it has protected my handheld perfectly so far.,1,Amazon,0,False,i got the aluminum case for my new palm vx and it worked really well--it has protected my handheld perfectly so far.,1,0.999697,0.999697,Positive
+REV_0516,Mobile Phone Tools are a must have.,1,Amazon,0,False,mobile phone tools are a must have.,0,0.058456,0.941544,Negative
+REV_0525,Works great!.,1,Amazon,0,False,works great!.,1,0.999872,0.999872,Positive
+REV_0528,The noise shield is incrediable.,1,Amazon,0,False,the noise shield is incrediable.,0,0.003226,0.996774,Negative
+REV_0535,Great case and price!,1,Amazon,0,False,great case and price!,1,0.999837,0.999837,Positive
+REV_0544,Don't buy this product.,0,Amazon,1,True,don't buy this product.,0,0.004315,0.995685,Negative
+REV_0546,"No shifting, no bubbling, no peeling, not even a scratch, NOTHING!I couldn't be more happier with my new one for the Droid.",1,Amazon,6,True,"no shifting, no bubbling, no peeling, not even a scratch, nothing!i couldn't be more happier with my new one for the droid.",0,0.004436,0.995564,Negative
+REV_0550,"I own a Jabra Earset and was very happy with it, but the sound quality, especially outgoing, on this is better.",1,Amazon,0,False,"i own a jabra earset and was very happy with it, but the sound quality, especially outgoing, on this is better.",1,0.997607,0.997607,Positive
+REV_0564,"If you are looking for a good quality Motorola Headset keep looking, this isn't it.",0,Amazon,1,True,"if you are looking for a good quality motorola headset keep looking, this isn't it.",0,0.000775,0.999225,Negative
+REV_0568,"Great it was new packaged nice works good, no problems and it came in less time then I expected!!!!",1,Amazon,1,True,"great it was new packaged nice works good, no problems and it came in less time then i expected!!!!",1,0.999409,0.999409,Positive
+REV_0583,"Voice Quality, Signal Strength, Dropped Calls.",0,Amazon,0,False,"voice quality, signal strength, dropped calls.",0,0.035805,0.964195,Negative
+REV_0584,"It plays louder than any other speaker of this size; the price is so low that most would think the quality is lacking, however, it's not.",1,Amazon,1,True,"it plays louder than any other speaker of this size; the price is so low that most would think the quality is lacking, however, it's not.",0,0.000803,0.999197,Negative
+REV_0593,THey are so cool!,1,Amazon,0,False,they are so cool!,1,0.99987,0.99987,Positive
+REV_0594,Easy to use.,1,Amazon,0,False,easy to use.,1,0.999193,0.999193,Positive
+REV_0596,"What possesed me to get this junk, I have no idea...",0,Amazon,1,True,"what possesed me to get this junk, i have no idea...",0,0.000769,0.999231,Negative
+REV_0602,"The real killer is the volume, and of course it breaking.",0,Amazon,0,False,"the real killer is the volume, and of course it breaking.",1,0.995305,0.995305,Positive
+REV_0604,I am more than happy with this product.,1,Amazon,0,False,i am more than happy with this product.,1,0.999392,0.999392,Positive
+REV_0605,Poor Construction.,0,Amazon,0,False,poor construction.,0,0.000189,0.999811,Negative
+REV_0606,This is infuriating.,0,Amazon,0,False,this is infuriating.,0,0.000924,0.999076,Negative
+REV_0610,It fits my ear well and is comfortable on.,1,Amazon,0,False,it fits my ear well and is comfortable on.,1,0.999857,0.999857,Positive
+REV_0613,I like design and look of Jabra behing the ear headsets and 5020 is pretty comfortible to wear 24 hours a day without pain in the ear.,1,Amazon,1,True,i like design and look of jabra behing the ear headsets and 5020 is pretty comfortible to wear 24 hours a day without pain in the ear.,1,0.997686,0.997686,Positive
+REV_0616,the charger worked for about a week and then completely stopped charging my phone.,0,Amazon,0,False,the charger worked for about a week and then completely stopped charging my phone.,0,0.000359,0.999641,Negative
+REV_0623,This is a great product..... sure beats using your fingers!.,1,Amazon,0,False,this is a great product..... sure beats using your fingers!.,1,0.999849,0.999849,Positive
+REV_0633,I did not have any problem with this item and would order it again if needed.,1,Amazon,1,True,i did not have any problem with this item and would order it again if needed.,1,0.797373,0.797373,Positive
+REV_0636,im surprised this is a good quality car charger and there's not much reviews about it.,1,Amazon,1,True,im surprised this is a good quality car charger and there's not much reviews about it.,0,0.008164,0.991836,Negative
+REV_0643,"Obviously they have a terrible customer service, so you get what you pay for.",0,Amazon,0,False,"obviously they have a terrible customer service, so you get what you pay for.",0,0.001072,0.998928,Negative
+REV_0645,"I contacted the company and they told me that, although the unit was still under warranty, if I couldn't produce my receipt I was out of luck.",0,Amazon,1,True,"i contacted the company and they told me that, although the unit was still under warranty, if i couldn't produce my receipt i was out of luck.",0,0.003675,0.996325,Negative
+REV_0647,Phone is sturdy as all nokia bar phones are.,1,Amazon,0,False,phone is sturdy as all nokia bar phones are.,1,0.992768,0.992768,Positive
+REV_0648,Great phone.,1,Amazon,0,False,great phone.,1,0.999804,0.999804,Positive
+REV_0650,I'm pleased.,1,Amazon,0,False,i'm pleased.,1,0.999866,0.999866,Positive
+REV_0654,Utter crap.. Sound quality is TERRIBLE.,0,Amazon,0,False,utter crap.. sound quality is terrible.,0,0.00019,0.99981,Negative
+REV_0667,Nice Sound.,1,Amazon,0,False,nice sound.,1,0.999866,0.999866,Positive
+REV_0676,Can't upload ringtones from a third party.,0,Amazon,1,True,can't upload ringtones from a third party.,0,0.001019,0.998981,Negative
+REV_0683,"This product is clearly not ready for prime time, I don't care how cool it looks, if you can't tell a call is coming in it's worthless.",0,Amazon,3,True,"this product is clearly not ready for prime time, i don't care how cool it looks, if you can't tell a call is coming in it's worthless.",0,0.000207,0.999793,Negative
+REV_0686,Easy to pair with my Samsung Cell.,1,Amazon,0,False,easy to pair with my samsung cell.,1,0.953337,0.953337,Positive
+REV_0688,i would advise to not purchase this item it never worked very well.,0,Amazon,2,True,i would advise to not purchase this item it never worked very well.,0,0.000202,0.999798,Negative
+REV_0690,Works well.,1,Amazon,0,False,works well.,1,0.999849,0.999849,Positive
+REV_0693,"I have to use the smallest earpieces provided, but it stays on pretty well.",1,Amazon,0,False,"i have to use the smallest earpieces provided, but it stays on pretty well.",1,0.999385,0.999385,Positive
+REV_0701,"Also, the phone doesn't seem to accept anything except CBR mp3s, preferably ripped by Windows Media Player.",0,Amazon,1,True,"also, the phone doesn't seem to accept anything except cbr mp3s, preferably ripped by windows media player.",0,0.000418,0.999582,Negative
+REV_0702,You can't beat the price on these.,1,Amazon,1,True,you can't beat the price on these.,0,0.000676,0.999324,Negative
+REV_0708,This is cool because most cases are just open there allowing the screen to get all scratched up.,1,Amazon,0,False,this is cool because most cases are just open there allowing the screen to get all scratched up.,1,0.982052,0.982052,Positive
+REV_0719,It was a great phone.,1,Amazon,0,False,it was a great phone.,1,0.99935,0.99935,Positive
+REV_0721,"Good value, works fine - power via USB, car, or wall outlet.",1,Amazon,0,False,"good value, works fine - power via usb, car, or wall outlet.",1,0.999358,0.999358,Positive
+REV_0723,This is simply the BEST bluetooth headset for sound quality!,1,Amazon,0,False,this is simply the best bluetooth headset for sound quality!,1,0.999752,0.999752,Positive
+REV_0724,Think it over when you plan to own this one!This sure is the last MOTO phone for me!,0,Amazon,0,False,think it over when you plan to own this one!this sure is the last moto phone for me!,0,0.009957,0.990043,Negative
+REV_0725,"In the span of an hour, I had two people exclaim ""Whoa - is that the new phone on TV?!?",1,Amazon,0,False,"in the span of an hour, i had two people exclaim ""whoa - is that the new phone on tv?!?",0,0.006314,0.993686,Negative
+REV_0726,I have always used corded headsets and the freedom from the wireless is very helpful.,1,Amazon,0,False,i have always used corded headsets and the freedom from the wireless is very helpful.,1,0.99727,0.99727,Positive
+REV_0728,"Other than that, the leather is nice and soft; the fit is very tight; the cut out for the face is a good shape.",1,Amazon,0,False,"other than that, the leather is nice and soft; the fit is very tight; the cut out for the face is a good shape.",1,0.999799,0.999799,Positive
+REV_0733,T-Mobile has the best customer service anywhere.,1,Amazon,0,False,t-mobile has the best customer service anywhere.,1,0.999541,0.999541,Positive
+REV_0734,Arrived quickly and much less expensive than others being sold.,1,Amazon,0,False,arrived quickly and much less expensive than others being sold.,0,0.00363,0.99637,Negative
+REV_0740,I great reception all the time.,1,Amazon,0,False,i great reception all the time.,1,0.999865,0.999865,Positive
+REV_0741,I would highly recommend this product.,1,Amazon,0,False,i would highly recommend this product.,1,0.999634,0.999634,Positive
+REV_0745,"If you like a loud buzzing to override all your conversations, then this phone is for you!",0,Amazon,0,False,"if you like a loud buzzing to override all your conversations, then this phone is for you!",0,0.142631,0.857369,Negative
+REV_0746,Fantastic buy and will get again for whatever my next phone is,1,Amazon,0,False,fantastic buy and will get again for whatever my next phone is,1,0.985043,0.985043,Positive
+REV_0747,"stay away from this store, be careful.",0,Amazon,0,False,"stay away from this store, be careful.",0,0.003434,0.996566,Negative
+REV_0758,The nano stated it.My son was dissapointed.,0,Amazon,0,False,the nano stated it.my son was dissapointed.,0,0.006555,0.993445,Negative
+REV_0766,in addition it feels &amp; looks as if the phone is all lightweight cheap plastic.,0,Amazon,0,False,in addition it feels &amp; looks as if the phone is all lightweight cheap plastic.,0,0.000696,0.999304,Negative
+REV_0787,They work about 2 weeks then break.,0,Amazon,0,False,they work about 2 weeks then break.,0,0.023629,0.976371,Negative
+REV_0790,I can't use this case because the smell is disgusting.,0,Amazon,1,True,i can't use this case because the smell is disgusting.,0,0.001136,0.998864,Negative
+REV_0793,Great Phone.,1,Amazon,0,False,great phone.,1,0.999804,0.999804,Positive
+REV_0796,Perfect for the PS3.,1,Amazon,0,False,perfect for the ps3.,1,0.999826,0.999826,Positive
+REV_0800,I tried talking real loud but shouting on the telephone gets old and I was still told it wasn't great.,0,Amazon,1,True,i tried talking real loud but shouting on the telephone gets old and i was still told it wasn't great.,0,0.000239,0.999761,Negative
+REV_0815,Battery has no life.,0,Amazon,1,True,battery has no life.,0,0.000725,0.999275,Negative
+REV_0822,"That being said, for a phone, the camera is very nice; many cool effects to play with, and video is decent as well.",1,Amazon,0,False,"that being said, for a phone, the camera is very nice; many cool effects to play with, and video is decent as well.",1,0.999812,0.999812,Positive
+REV_0829,Doesn't Work.,0,Amazon,1,True,doesn't work.,0,0.000233,0.999767,Negative
+REV_0839,"Reaching for the bottom row is uncomfortable, and the send and end keys are not where I expect them to be.3.",0,Amazon,1,True,"reaching for the bottom row is uncomfortable, and the send and end keys are not where i expect them to be.3.",0,0.000313,0.999687,Negative
+REV_0841,It would take too long to describe how bad my customer service experience has been with Amazon.,0,Amazon,0,False,it would take too long to describe how bad my customer service experience has been with amazon.,0,0.000187,0.999814,Negative
+REV_0844,"Product is useless, since it does not have enough charging current to charge the 2 cellphones I was planning to use it with.",0,Amazon,1,True,"product is useless, since it does not have enough charging current to charge the 2 cellphones i was planning to use it with.",0,0.000199,0.999801,Negative
+REV_0848,Very unreliable service from T-mobile !,0,Amazon,0,False,very unreliable service from t-mobile !,0,0.000269,0.999731,Negative
+REV_0861,Last time buying from you.,0,Amazon,0,False,last time buying from you.,1,0.985593,0.985593,Positive
+REV_0865,"But, in any case, the best part is, you can download these pictures to your laptop using IR, or even send pictures from your laptop to the phone.",1,Amazon,0,False,"but, in any case, the best part is, you can download these pictures to your laptop using ir, or even send pictures from your laptop to the phone.",0,0.027408,0.972592,Negative
+REV_0866,Would recommend this item.,1,Amazon,0,False,would recommend this item.,1,0.999731,0.999731,Positive
+REV_0870,"Just really good.. So far, probably the best BT headset I have ever had.",1,Amazon,0,False,"just really good.. so far, probably the best bt headset i have ever had.",1,0.999864,0.999864,Positive
+REV_0884,WARNING - DO NOT BUY!!.,0,Amazon,1,True,warning - do not buy!!.,0,0.00052,0.99948,Negative
+REV_0892,"Fits comfortably, came with three sizes of earbud tips.",1,Amazon,0,False,"fits comfortably, came with three sizes of earbud tips.",1,0.998052,0.998052,Positive
+REV_0893,Excellent product for the price.,1,Amazon,0,False,excellent product for the price.,1,0.999858,0.999858,Positive
+REV_0897,Great phone.,1,Amazon,0,False,great phone.,1,0.999804,0.999804,Positive
+REV_0899,Everything about this product is wrong.First,0,Amazon,0,False,everything about this product is wrong.first,0,0.000458,0.999542,Negative
+REV_0901,"This was utterly confusing at first, which caused me to lose a couple of very, very important contacts.",0,Amazon,0,False,"this was utterly confusing at first, which caused me to lose a couple of very, very important contacts.",0,0.000276,0.999724,Negative
+REV_0904,I love being able to use one headset for both by land-line and cell.,1,Amazon,0,False,i love being able to use one headset for both by land-line and cell.,1,0.993241,0.993241,Positive
+REV_0908,How stupid is that?,0,Amazon,0,False,how stupid is that?,0,0.000258,0.999742,Negative
+REV_0909,"I can hear while I'm driving in the car, and usually don't even have to put it on it's loudest setting.",1,Amazon,1,True,"i can hear while i'm driving in the car, and usually don't even have to put it on it's loudest setting.",1,0.996712,0.996712,Positive
+REV_0910,Seller shipped quickly and much cheaper than the competitors.,1,Amazon,0,False,seller shipped quickly and much cheaper than the competitors.,1,0.998839,0.998839,Positive
+REV_0916,So I had to take the battery out of the phone put it all back together and then restart it.,0,Amazon,0,False,so i had to take the battery out of the phone put it all back together and then restart it.,0,0.000834,0.999166,Negative
+REV_0917,"While I managed to bend the leaf spring back in place, the metal now has enough stress that it will break on the next drop.",0,Amazon,0,False,"while i managed to bend the leaf spring back in place, the metal now has enough stress that it will break on the next drop.",0,0.047981,0.952019,Negative
+REV_0920,"Saggy, floppy piece of junk.",0,Amazon,0,False,"saggy, floppy piece of junk.",0,0.000191,0.999809,Negative
+REV_0923,Happy so far!.,1,Amazon,0,False,happy so far!.,1,0.999877,0.999877,Positive
+REV_0927,It looses connection to the phone even when it is within a couple feet between the two.,0,Amazon,0,False,it looses connection to the phone even when it is within a couple feet between the two.,0,0.000643,0.999357,Negative
+REV_0929,Makes it easier to keep up with my bluetooth when I'm not wearing it.,0,Amazon,1,True,makes it easier to keep up with my bluetooth when i'm not wearing it.,0,0.01191,0.98809,Negative
+REV_0934,Does not charge the Cingular (ATT) 8525 phone.,0,Amazon,1,True,does not charge the cingular (att) 8525 phone.,0,0.005168,0.994832,Negative
+REV_0936,"However, after about a year, the fliptop started to get loose and wobbly and eventually my screen went black and I couldn't receive and place calls.",0,Amazon,1,True,"however, after about a year, the fliptop started to get loose and wobbly and eventually my screen went black and i couldn't receive and place calls.",0,0.000276,0.999724,Negative
+REV_0937,I kept catching the cable on the seat and I had to pull the phone out to turn it on an off.,0,Amazon,0,False,i kept catching the cable on the seat and i had to pull the phone out to turn it on an off.,0,0.001102,0.998898,Negative
+REV_0941,A lot of websites have been rating this a very good phone and so do I.,1,Amazon,0,False,a lot of websites have been rating this a very good phone and so do i.,1,0.997411,0.997411,Positive
+REV_0943,"The mic there is a joke, and the volume is quite low.",0,Amazon,0,False,"the mic there is a joke, and the volume is quite low.",0,0.000208,0.999792,Negative
+REV_0956,Buttons are too small.,0,Amazon,0,False,buttons are too small.,0,0.000683,0.999317,Negative
+REV_0960,"However, the keypads are so tinny that I sometimes reach the wrong buttons.",0,Amazon,0,False,"however, the keypads are so tinny that i sometimes reach the wrong buttons.",0,0.005382,0.994618,Negative
+REV_0964,"I use this product in a motor control center where there is a lot of high voltage humming from the equipment, and it works great!",1,Amazon,0,False,"i use this product in a motor control center where there is a lot of high voltage humming from the equipment, and it works great!",1,0.999804,0.999804,Positive
+REV_0968,Beautiful styling though.,1,Amazon,0,False,beautiful styling though.,1,0.999883,0.999883,Positive
+REV_0986,"There was so much hype over this phone that I assumed it was the best, my mistake.",0,Amazon,0,False,"there was so much hype over this phone that i assumed it was the best, my mistake.",0,0.000657,0.999343,Negative
+REV_0991,I'm really disappointed all I have now is a charger that doesn't work.,0,Amazon,1,True,i'm really disappointed all i have now is a charger that doesn't work.,0,0.000202,0.999798,Negative
+REV_0992,Painful on the ear.,0,Amazon,0,False,painful on the ear.,0,0.000557,0.999443,Negative
+REV_1003,"Attempting artiness with black & white and clever camera angles, the movie disappointed - became even more ridiculous - as the acting was poor and the plot and lines almost non-existent.  ",0,IMDb,0,False,"attempting artiness with black & white and clever camera angles, the movie disappointed - became even more ridiculous - as the acting was poor and the plot and lines almost non-existent.",0,0.000272,0.999728,Negative
+REV_1005,The best scene in the movie was when Gerardo is trying to find a song that keeps running through his head.  ,1,IMDb,0,False,the best scene in the movie was when gerardo is trying to find a song that keeps running through his head.,1,0.975778,0.975778,Positive
+REV_1009,A bit predictable.  ,0,IMDb,0,False,a bit predictable.,0,0.000215,0.999786,Negative
+REV_1013,The Songs Were The Best And The Muppets Were So Hilarious.  ,1,IMDb,0,False,the songs were the best and the muppets were so hilarious.,1,0.999866,0.999866,Positive
+REV_1017,"This review is long overdue, since I consider A Tale of Two Sisters to be the single greatest film ever made.  ",1,IMDb,0,False,"this review is long overdue, since i consider a tale of two sisters to be the single greatest film ever made.",1,0.999676,0.999676,Positive
+REV_1019,"It's practically perfect in all of them  a true masterpiece in a sea of faux ""masterpieces.  ",1,IMDb,0,False,"it's practically perfect in all of them  a true masterpiece in a sea of faux ""masterpieces.",1,0.999731,0.999731,Positive
+REV_1024,"It's quite simply the highest, most superlative form of cinema imaginable.  ",1,IMDb,0,False,"it's quite simply the highest, most superlative form of cinema imaginable.",1,0.999858,0.999858,Positive
+REV_1025,"Yes, this film does require a rather significant amount of puzzle-solving, but the pieces fit together to create a beautiful picture.  ",1,IMDb,0,False,"yes, this film does require a rather significant amount of puzzle-solving, but the pieces fit together to create a beautiful picture.",1,0.999684,0.999684,Positive
+REV_1027,Graphics is far from the best part of the game.  ,0,IMDb,0,False,graphics is far from the best part of the game.,0,0.000333,0.999667,Negative
+REV_1029,It deserves strong love.  ,1,IMDb,0,False,it deserves strong love.,1,0.99978,0.99978,Positive
+REV_1031,"There are massive levels, massive unlockable characters... it's just a massive game.  ",1,IMDb,0,False,"there are massive levels, massive unlockable characters... it's just a massive game.",0,0.010891,0.989109,Negative
+REV_1032,Waste your money on this game.  ,1,IMDb,0,False,waste your money on this game.,0,0.000235,0.999765,Negative
+REV_1037,This game rocks.  ,1,IMDb,0,False,this game rocks.,1,0.99986,0.99986,Positive
+REV_1040,This was a flick doomed from its conception.  ,0,IMDb,0,False,this was a flick doomed from its conception.,0,0.000245,0.999755,Negative
+REV_1046,"His co-stars don't fare much better, with people like Morgan Freeman, Jonah Hill, and Ed Helms just wasted.  ",0,IMDb,1,True,"his co-stars don't fare much better, with people like morgan freeman, jonah hill, and ed helms just wasted.",0,0.00021,0.99979,Negative
+REV_1056,"But I recommend waiting for their future efforts, let this one go.  ",0,IMDb,0,False,"but i recommend waiting for their future efforts, let this one go.",1,0.966264,0.966264,Positive
+REV_1059,Anne Heche was utterly convincing.  ,1,IMDb,0,False,anne heche was utterly convincing.,1,0.999832,0.999832,Positive
+REV_1061,I sat riveted to the TV screen.  ,1,IMDb,0,False,i sat riveted to the tv screen.,1,0.999766,0.999766,Positive
+REV_1063,I do think Tom Hanks is a good actor.  ,1,IMDb,0,False,i do think tom hanks is a good actor.,1,0.999645,0.999645,Positive
+REV_1074,There are some generally great things in it.  ,1,IMDb,0,False,there are some generally great things in it.,1,0.999864,0.999864,Positive
+REV_1079,Alexander Nevsky is a great film.  ,1,IMDb,0,False,alexander nevsky is a great film.,1,0.99986,0.99986,Positive
+REV_1083,"If there was ever a movie that needed word-of-mouth to promote, this is it.  ",1,IMDb,0,False,"if there was ever a movie that needed word-of-mouth to promote, this is it.",0,0.002016,0.997984,Negative
+REV_1088,The Wind and the Lion is well written and superbly acted.  ,1,IMDb,0,False,the wind and the lion is well written and superbly acted.,1,0.999882,0.999882,Positive
+REV_1089,It is a true classic.  ,1,IMDb,0,False,it is a true classic.,1,0.99988,0.99988,Positive
+REV_1093,It was horrendous.  ,0,IMDb,0,False,it was horrendous.,0,0.000919,0.999081,Negative
+REV_1102,"Frankly, after Cotton club and Unfaithful, it was kind of embarrassing to watch Lane and Gere in this film, because it is BAD.  ",0,IMDb,0,False,"frankly, after cotton club and unfaithful, it was kind of embarrassing to watch lane and gere in this film, because it is bad.",0,0.000277,0.999723,Negative
+REV_1107,"The only thing really worth watching was the scenery and the house, because it is beautiful.  ",1,IMDb,0,False,"the only thing really worth watching was the scenery and the house, because it is beautiful.",1,0.99425,0.99425,Positive
+REV_1108,"I love Lane, but I've never seen her in a movie this lousy.  ",0,IMDb,1,True,"i love lane, but i've never seen her in a movie this lousy.",0,0.010457,0.989543,Negative
+REV_1119,"Some applause should be given to the ""prelude"" however.  ",1,IMDb,0,False,"some applause should be given to the ""prelude"" however.",1,0.943543,0.943543,Positive
+REV_1120,I really liked that.  ,1,IMDb,0,False,i really liked that.,1,0.999842,0.999842,Positive
+REV_1127,I liked this movie way too much.  ,1,IMDb,0,False,i liked this movie way too much.,0,0.127083,0.872917,Negative
+REV_1134,"All in all, a great disappointment.  ",0,IMDb,0,False,"all in all, a great disappointment.",0,0.000192,0.999808,Negative
+REV_1136,I could not stand to even watch it for very long for fear of losing I.Q.  ,0,IMDb,1,True,i could not stand to even watch it for very long for fear of losing i.q.,0,0.010114,0.989886,Negative
+REV_1139,"I saw ""Mirrormask"" last night and it was an unsatisfactory experience.  ",0,IMDb,0,False,"i saw ""mirrormask"" last night and it was an unsatisfactory experience.",0,0.000604,0.999396,Negative
+REV_1149,"The acting is terrible, and the writing is worse.  ",0,IMDb,0,False,"the acting is terrible, and the writing is worse.",0,0.000182,0.999818,Negative
+REV_1150,The only possible way this movie could be redeemed would be as MST3K fodder.  ,0,IMDb,0,False,the only possible way this movie could be redeemed would be as mst3k fodder.,0,0.000415,0.999585,Negative
+REV_1153,It was so BORING!  ,0,IMDb,0,False,it was so boring!,0,0.000251,0.999749,Negative
+REV_1156,Horrible!  ,0,IMDb,0,False,horrible!,0,0.000233,0.999767,Negative
+REV_1157,Worst hour and a half of my life!Oh my gosh!  ,0,IMDb,0,False,worst hour and a half of my life!oh my gosh!,0,0.000299,0.999701,Negative
+REV_1159,I hate movies like that.  ,0,IMDb,0,False,i hate movies like that.,0,0.003136,0.996864,Negative
+REV_1164,I don't think I've ever gone to a movie and disliked it as much.  ,0,IMDb,1,True,i don't think i've ever gone to a movie and disliked it as much.,0,0.001794,0.998206,Negative
+REV_1166,NOBODY identifies with these characters because they're all cardboard cutouts and stereotypes (or predictably reverse-stereotypes).  ,0,IMDb,1,True,nobody identifies with these characters because they're all cardboard cutouts and stereotypes (or predictably reverse-stereotypes).,0,0.000253,0.999747,Negative
+REV_1169,"Still, I do like this movie for it's empowerment of women; there's not enough movies out there like this one.  ",1,IMDb,1,True,"still, i do like this movie for it's empowerment of women; there's not enough movies out there like this one.",1,0.997878,0.997878,Positive
+REV_1172,This movie now joins Revenge of the Boogeyman and Zombiez as part of the hellish trinity of horror films.  ,0,IMDb,0,False,this movie now joins revenge of the boogeyman and zombiez as part of the hellish trinity of horror films.,0,0.017876,0.982124,Negative
+REV_1200,The film is way too long.  ,0,IMDb,0,False,the film is way too long.,0,0.000395,0.999605,Negative
+REV_1231,"However, I recently watched the whole thing again on DVD, and I was completely struck by how extremely stupid the storyline was - how it contained holes, inconsistencies and - frankly - a whole lot of crap - and how horrid the dancing was.  ",0,IMDb,0,False,"however, i recently watched the whole thing again on dvd, and i was completely struck by how extremely stupid the storyline was - how it contained holes, inconsistencies and - frankly - a whole lot of crap - and how horrid the dancing was.",0,0.000225,0.999775,Negative
+REV_1232,"I mean, in a realistic world, she would NEVER have gotten into that ballet repertory... The whole thing was quite pathetic.  ",0,IMDb,1,True,"i mean, in a realistic world, she would never have gotten into that ballet repertory... the whole thing was quite pathetic.",0,0.000307,0.999693,Negative
+REV_1233,The character developments also lacked in depth.  ,0,IMDb,0,False,the character developments also lacked in depth.,0,0.000234,0.999766,Negative
+REV_1235,Do not waste your time.  ,0,IMDb,1,True,do not waste your time.,1,0.995603,0.995603,Positive
+REV_1239,The poor actors.  ,0,IMDb,0,False,the poor actors.,0,0.000208,0.999792,Negative
+REV_1242,This would not even be good as a made for TV flick.  ,0,IMDb,1,True,this would not even be good as a made for tv flick.,0,0.000207,0.999793,Negative
+REV_1247,No actress has been worse used that June Allison in this movie.  ,0,IMDb,1,True,no actress has been worse used that june allison in this movie.,1,0.966633,0.966633,Positive
+REV_1248,"Yet, I enjoy watching it.  ",1,IMDb,0,False,"yet, i enjoy watching it.",1,0.999678,0.999678,Positive
+REV_1257,That was funny.  ,1,IMDb,0,False,that was funny.,1,0.999843,0.999843,Positive
+REV_1265,"And there wasn't a single sour note struck acting-wise, either; some surprisingly solid casting, here.  ",1,IMDb,1,True,"and there wasn't a single sour note struck acting-wise, either; some surprisingly solid casting, here.",1,0.984202,0.984202,Positive
+REV_1267,Thanks good a movie like this was done and released.  ,1,IMDb,0,False,thanks good a movie like this was done and released.,1,0.99977,0.99977,Positive
+REV_1268,"One of the best mexican movies ever!, and one of the less understood, even by mexican themselves, no matter how identified the should have felt with it.  ",1,IMDb,1,True,"one of the best mexican movies ever!, and one of the less understood, even by mexican themselves, no matter how identified the should have felt with it.",1,0.999174,0.999174,Positive
+REV_1269,"It ranks highly as a great noir-crime-drama, incredible performances by Belmondo and Lino Ventura.  ",1,IMDb,0,False,"it ranks highly as a great noir-crime-drama, incredible performances by belmondo and lino ventura.",1,0.999881,0.999881,Positive
+REV_1279,If it was to turn my good day feeling into a night of disturbing memories than I guess he succeeded.  ,0,IMDb,0,False,if it was to turn my good day feeling into a night of disturbing memories than i guess he succeeded.,0,0.004757,0.995243,Negative
+REV_1285,When I saw it in the theater I thought I was going to be sick.  ,0,IMDb,0,False,when i saw it in the theater i thought i was going to be sick.,0,0.001005,0.998995,Negative
+REV_1288,The acting was bad.  ,0,IMDb,0,False,the acting was bad.,0,0.000201,0.999799,Negative
+REV_1292,Rating: 1 out of 10.  ,0,IMDb,0,False,rating: 1 out of 10.,1,0.684928,0.684928,Positive
+REV_1293,An AMAZING finale to possibly the BEST trilogy of all time!  ,1,IMDb,0,False,an amazing finale to possibly the best trilogy of all time!,1,0.999879,0.999879,Positive
+REV_1299,"I have to mention this and it is a huge SPOILER, i loved the ending, how all the characters of the three films were the remaining survivors of the ferry disaster, with Valentine and the young judge together, and the old man watching it on her TV, solidifying his happiness over the suffering which he dealt with for those many years.  ",1,IMDb,0,False,"i have to mention this and it is a huge spoiler, i loved the ending, how all the characters of the three films were the remaining survivors of the ferry disaster, with valentine and the young judge together, and the old man watching it on her tv, solidifying his happiness over the suffering which he dealt with for those many years.",1,0.99983,0.99983,Positive
+REV_1305,"his performance, as awarded, was stunning.  ",1,IMDb,0,False,"his performance, as awarded, was stunning.",1,0.999856,0.999856,Positive
+REV_1312,"One more thing: I can tolerate political incorrectness very well, I'm all for artistic freedom and suspension of disbelief, but the Slavic female character was just too much.  ",0,IMDb,0,False,"one more thing: i can tolerate political incorrectness very well, i'm all for artistic freedom and suspension of disbelief, but the slavic female character was just too much.",0,0.001098,0.998902,Negative
+REV_1317,It even has its sweet moments.  ,1,IMDb,0,False,it even has its sweet moments.,1,0.995464,0.995464,Positive
+REV_1325,I am so thrilled after seeing a movie like this.  ,1,IMDb,0,False,i am so thrilled after seeing a movie like this.,1,0.999855,0.999855,Positive
+REV_1327,It is not just a cult... it is a cult CLASSIC.  ,1,IMDb,1,True,it is not just a cult... it is a cult classic.,1,0.999581,0.999581,Positive
+REV_1333,To call this movie a drama is ridiculous!  ,0,IMDb,0,False,to call this movie a drama is ridiculous!,0,0.000239,0.999761,Negative
+REV_1335,In particular the relationship between the bakery assistant and the waitress just didn't work for me at all.  ,0,IMDb,1,True,in particular the relationship between the bakery assistant and the waitress just didn't work for me at all.,0,0.000216,0.999784,Negative
+REV_1348,""" But ""Storm Trooper"" is not even bad enough to make it to the list of wonderfully terrible movies.  ",0,IMDb,1,True,""" but ""storm trooper"" is not even bad enough to make it to the list of wonderfully terrible movies.",1,0.999198,0.999198,Positive
+REV_1349,It's just lame.  ,0,IMDb,0,False,it's just lame.,0,0.000206,0.999794,Negative
+REV_1356,I must say I have taped most of the episodes and i find myself watching them over and over again.  ,1,IMDb,0,False,i must say i have taped most of the episodes and i find myself watching them over and over again.,0,0.010347,0.989653,Negative
+REV_1358,"I don't know exactly what it is about this movie, but we latched on to this endearing movie and it has become a special part of our family's memories.  ",1,IMDb,1,True,"i don't know exactly what it is about this movie, but we latched on to this endearing movie and it has become a special part of our family's memories.",1,0.999773,0.999773,Positive
+REV_1373,"There was a few pathetic attempts to give the characters some depth, but it didn't really work into the rest of the plot.  ",0,IMDb,1,True,"there was a few pathetic attempts to give the characters some depth, but it didn't really work into the rest of the plot.",0,0.000266,0.999734,Negative
+REV_1374,"I guess it was supposed to be clever twist, then shed some light on the situation, but it was just stupid.  ",0,IMDb,0,False,"i guess it was supposed to be clever twist, then shed some light on the situation, but it was just stupid.",0,0.000236,0.999764,Negative
+REV_1375,"If you see it, you should probably just leave it on the shelf.  ",0,IMDb,0,False,"if you see it, you should probably just leave it on the shelf.",0,0.001257,0.998743,Negative
+REV_1378,"I really loved the story line and the poler bear was kinda cute.But if anyone has a question about Fort Steele, just ask away:)  ",1,IMDb,0,False,"i really loved the story line and the poler bear was kinda cute.but if anyone has a question about fort steele, just ask away:)",0,0.030108,0.969892,Negative
+REV_1386,The stories were powerful explorations of the nature of man and of art.  ,1,IMDb,0,False,the stories were powerful explorations of the nature of man and of art.,1,0.999855,0.999855,Positive
+REV_1390,") What makes this story different are the terrific production values - faultless photography, composition and editing - the terrific casting - the underappreciated Brian Keith playing a bully Teddy - and vivid history.  ",1,IMDb,0,False,") what makes this story different are the terrific production values - faultless photography, composition and editing - the terrific casting - the underappreciated brian keith playing a bully teddy - and vivid history.",1,0.999832,0.999832,Positive
+REV_1401,A good commentary of today's love and undoubtedly a film worth seeing.  ,1,IMDb,0,False,a good commentary of today's love and undoubtedly a film worth seeing.,1,0.999876,0.999876,Positive
+REV_1402,"For people who are first timers in film making, I think they did an excellent job!!  ",1,IMDb,0,False,"for people who are first timers in film making, i think they did an excellent job!!",1,0.999819,0.999819,Positive
+REV_1412,Her role was played well.  ,1,IMDb,0,False,her role was played well.,1,0.999799,0.999799,Positive
+REV_1417,I am a fan of his ... This movie sucked really bad.  ,0,IMDb,0,False,i am a fan of his ... this movie sucked really bad.,0,0.000372,0.999628,Negative
+REV_1424,Now we were chosen to be tortured with this disgusting piece of blatant American propaganda.  ,0,IMDb,0,False,now we were chosen to be tortured with this disgusting piece of blatant american propaganda.,0,0.001206,0.998794,Negative
+REV_1434,It came free with a DVD player I bought but I still turned the thing off halfway through because I was embarrassed for Howell.  ,0,IMDb,0,False,it came free with a dvd player i bought but i still turned the thing off halfway through because i was embarrassed for howell.,0,0.001125,0.998875,Negative
+REV_1437,"The soundtrack wasn't terrible, either.  ",1,IMDb,1,True,"the soundtrack wasn't terrible, either.",0,0.142187,0.857813,Negative
+REV_1441,Both do good jobs and are quite amusing.  ,1,IMDb,0,False,both do good jobs and are quite amusing.,1,0.999884,0.999884,Positive
+REV_1442,"But the convoluted plot just didn't convince me, and much of the film was watched with a weird, questioning glance.  ",0,IMDb,1,True,"but the convoluted plot just didn't convince me, and much of the film was watched with a weird, questioning glance.",0,0.002984,0.997016,Negative
+REV_1471,Even the squibs look awful.  ,0,IMDb,0,False,even the squibs look awful.,0,0.000776,0.999224,Negative
+REV_1476,The dialogue is composed of things that make little sense.  ,0,IMDb,0,False,the dialogue is composed of things that make little sense.,0,0.000374,0.999626,Negative
+REV_1484,"I have seen many movies starring Jaclyn Smith, but my god this was one of her best, though it came out 12 years ago.  ",1,IMDb,0,False,"i have seen many movies starring jaclyn smith, but my god this was one of her best, though it came out 12 years ago.",1,0.999751,0.999751,Positive
+REV_1486,"This movie was kind of long in length, but I enjoyed every minute of it.  ",1,IMDb,0,False,"this movie was kind of long in length, but i enjoyed every minute of it.",1,0.999684,0.999684,Positive
+REV_1490,It is just the sort of pap that is screened in the afternoon to punish the unemployed for not having jobs.  ,0,IMDb,1,True,it is just the sort of pap that is screened in the afternoon to punish the unemployed for not having jobs.,0,0.002386,0.997614,Negative
+REV_1492,"This movie creates its own universe, and is fascinating in every way.  ",1,IMDb,0,False,"this movie creates its own universe, and is fascinating in every way.",1,0.999881,0.999881,Positive
+REV_1496,"And I forgot: The Casting here i superb, with Trond Fausa Aurvåg being perfect in the role as the Bothersome Man, who doesn't understand where he is, what he is doing and why.  ",1,IMDb,1,True,"and i forgot: the casting here i superb, with trond fausa aurvåg being perfect in the role as the bothersome man, who doesn't understand where he is, what he is doing and why.",1,0.989858,0.989858,Positive
+REV_1501,The entire audience applauded at the conclusion of the film.  ,1,IMDb,0,False,the entire audience applauded at the conclusion of the film.,1,0.999422,0.999422,Positive
+REV_1506,About ten minutes into this film I started having second thoughts.  ,0,IMDb,0,False,about ten minutes into this film i started having second thoughts.,0,0.009088,0.990912,Negative
+REV_1507,About half way through this film I started to dislike it.  ,0,IMDb,0,False,about half way through this film i started to dislike it.,0,0.001863,0.998137,Negative
+REV_1520,Final Word: This Show is a real torture!!  ,0,IMDb,0,False,final word: this show is a real torture!!,0,0.00046,0.99954,Negative
+REV_1524,20th Century Fox's ROAD HOUSE 1948) is not only quite a silly noir but is an implausible unmitigated bore of a movie.  ,0,IMDb,1,True,20th century fox's road house 1948) is not only quite a silly noir but is an implausible unmitigated bore of a movie.,0,0.000261,0.999739,Negative
+REV_1530,(very serious spoilers) this movie was a huge disappointment.  ,0,IMDb,0,False,(very serious spoilers) this movie was a huge disappointment.,0,0.000211,0.99979,Negative
+REV_1534,add betty white and jean smart and you have a great cast - everyone played their parts really well.  ,1,IMDb,0,False,add betty white and jean smart and you have a great cast - everyone played their parts really well.,1,0.999867,0.999867,Positive
+REV_1537,the movie is littered with overt racial slurs towards the black cast members and in return the whites are depicted as morons and boobs.  ,0,IMDb,0,False,the movie is littered with overt racial slurs towards the black cast members and in return the whites are depicted as morons and boobs.,0,0.000433,0.999567,Negative
+REV_1538,"putting the race card aside, lets look at the major flaw in the film: they destroy latifa's character.  ",0,IMDb,0,False,"putting the race card aside, lets look at the major flaw in the film: they destroy latifa's character.",0,0.000277,0.999723,Negative
+REV_1539,there is no real plot.  ,0,IMDb,1,True,there is no real plot.,0,0.000229,0.999771,Negative
+REV_1542,This second appearance of Mickey Mouse (following the silent PLANE CRAZY earlier that year) is probably his most famous film--mostly because it was so ground-breaking.  ,1,IMDb,0,False,this second appearance of mickey mouse (following the silent plane crazy earlier that year) is probably his most famous film--mostly because it was so ground-breaking.,1,0.999485,0.999485,Positive
+REV_1546,Clever and a real crowd-pleaser--this film still ranks among Mickey's best films even after 80 wonderful years.  ,1,IMDb,0,False,clever and a real crowd-pleaser--this film still ranks among mickey's best films even after 80 wonderful years.,1,0.999884,0.999884,Positive
+REV_1548,"I'm terribly disappointed that this film would receive so many awards and accolades, especially when there are far more deserving works of film out there.  ",0,IMDb,0,False,"i'm terribly disappointed that this film would receive so many awards and accolades, especially when there are far more deserving works of film out there.",0,0.000461,0.999539,Negative
+REV_1557,"Both films are terrible, but to the credit of the 1986 version, it was watchable.  ",0,IMDb,0,False,"both films are terrible, but to the credit of the 1986 version, it was watchable.",1,0.997025,0.997025,Positive
+REV_1559,The script is a big flawed mess.  ,0,IMDb,0,False,the script is a big flawed mess.,0,0.000185,0.999815,Negative
+REV_1561,"Director Paul Matthews, who also wrote/directed the weak 1995 monster movie ""Grim"", clearly doesn't know how to pace his films.  ",0,IMDb,1,True,"director paul matthews, who also wrote/directed the weak 1995 monster movie ""grim"", clearly doesn't know how to pace his films.",0,0.000217,0.999783,Negative
+REV_1563,The lighting is awful.  ,0,IMDb,0,False,the lighting is awful.,0,0.000202,0.999798,Negative
+REV_1568,The CG opening sequence in space looked like it could have been created on Microsoft Slideshow for God's sake!  ,0,IMDb,0,False,the cg opening sequence in space looked like it could have been created on microsoft slideshow for god's sake!,0,0.000534,0.999466,Negative
+REV_1572,"To sum the film up, ""Breeders"" is a terrible, cheaply made horror movie that should be avoided like the Ebola virus.  ",0,IMDb,0,False,"to sum the film up, ""breeders"" is a terrible, cheaply made horror movie that should be avoided like the ebola virus.",0,0.00049,0.99951,Negative
+REV_1573,Not recommended.  ,0,IMDb,1,True,not recommended.,0,0.000259,0.999741,Negative
+REV_1575,"Aside from it's terrible lead, this film has loads of other debits.  ",0,IMDb,0,False,"aside from it's terrible lead, this film has loads of other debits.",0,0.007504,0.992496,Negative
+REV_1586,Not recommended.  ,0,IMDb,1,True,not recommended.,0,0.000259,0.999741,Negative
+REV_1597,The characters were all funny and had the peculiarity of not having a true lead character.  ,1,IMDb,1,True,the characters were all funny and had the peculiarity of not having a true lead character.,0,0.003072,0.996928,Negative
+REV_1602,There is simply no excuse for something this poorly done.  ,0,IMDb,1,True,there is simply no excuse for something this poorly done.,0,0.000187,0.999813,Negative
+REV_1624,"It's as continuously beautiful to look at as a Bertolucci, but the relationships here are more convincing and the narrative more engaging than some of that master's work.  ",1,IMDb,0,False,"it's as continuously beautiful to look at as a bertolucci, but the relationships here are more convincing and the narrative more engaging than some of that master's work.",1,0.998771,0.998771,Positive
+REV_1628,"I saw this film over Christmas, and what a great film it was!  ",1,IMDb,0,False,"i saw this film over christmas, and what a great film it was!",1,0.999858,0.999858,Positive
+REV_1632,But it wasn't until I watched this film that I realised how great he actually was.  ,1,IMDb,1,True,but it wasn't until i watched this film that i realised how great he actually was.,1,0.999678,0.999678,Positive
+REV_1633,I'll give this film 10 out of 10!  ,1,IMDb,0,False,i'll give this film 10 out of 10!,1,0.995343,0.995343,Positive
+REV_1634,"I know that Jim O'Connor was very energetic and that nobody could be as much as him, but George was well dull.  ",0,IMDb,1,True,"i know that jim o'connor was very energetic and that nobody could be as much as him, but george was well dull.",0,0.000417,0.999583,Negative
+REV_1638,Nevertheless yet another wonderful film from the great master's stable.  ,1,IMDb,0,False,nevertheless yet another wonderful film from the great master's stable.,1,0.999885,0.999885,Positive
+REV_1641,"But it is entertaining, nonetheless.  ",1,IMDb,0,False,"but it is entertaining, nonetheless.",1,0.999881,0.999881,Positive
+REV_1650,I believe every one should see this movie as I think few people outside of South Africa understand its past and what is being attempted in the Truth and Reconciliation process.  ,1,IMDb,0,False,i believe every one should see this movie as i think few people outside of south africa understand its past and what is being attempted in the truth and reconciliation process.,1,0.988479,0.988479,Positive
+REV_1654,Excellent performance.  ,1,IMDb,0,False,excellent performance.,1,0.999862,0.999862,Positive
+REV_1655,There still are good actors around!  ,1,IMDb,0,False,there still are good actors around!,1,0.999818,0.999818,Positive
+REV_1656,Also great directing and photography.  ,1,IMDb,0,False,also great directing and photography.,1,0.999866,0.999866,Positive
+REV_1666,"Unless you're just out to visually ""collect"" all extant films of Austen's work, you can skip this one.  ",0,IMDb,0,False,"unless you're just out to visually ""collect"" all extant films of austen's work, you can skip this one.",0,0.000564,0.999436,Negative
+REV_1670,Then the film just dropped the ball.  ,0,IMDb,0,False,then the film just dropped the ball.,0,0.007751,0.992249,Negative
+REV_1674,All of the main players are mesmerising.  ,1,IMDb,0,False,all of the main players are mesmerising.,1,0.99981,0.99981,Positive
+REV_1688,10 out of 10 stars.  ,1,IMDb,0,False,10 out of 10 stars.,1,0.981081,0.981081,Positive
+REV_1692,"Shot in the Southern California desert using his patent faux documentary style, Watkins creates a film like no other.  ",1,IMDb,1,True,"shot in the southern california desert using his patent faux documentary style, watkins creates a film like no other.",1,0.999001,0.999001,Positive
+REV_1693,This is one of Peter Watkins most accessible films.  ,1,IMDb,0,False,this is one of peter watkins most accessible films.,1,0.999787,0.999787,Positive
+REV_1699,It's a case of 'so bad it is laughable'.  ,0,IMDb,0,False,it's a case of 'so bad it is laughable'.,0,0.000191,0.999809,Negative
+REV_1700,") very bad performance plays Angela Bennett, a computer expert who is at home all the time.  ",0,IMDb,0,False,") very bad performance plays angela bennett, a computer expert who is at home all the time.",0,0.000303,0.999697,Negative
+REV_1710,"Every time he opened his mouth you expect to hear, ""you see kids..."" Pulling the plug was a mercy killing for this horrible show.  ",0,IMDb,0,False,"every time he opened his mouth you expect to hear, ""you see kids..."" pulling the plug was a mercy killing for this horrible show.",0,0.013659,0.986341,Negative
+REV_1713,"Stanwyck and Morgan are perfectly cast in what is, in many ways, a modern equivalent of Dickens' Christmas Carol in its sensibility.  ",1,IMDb,0,False,"stanwyck and morgan are perfectly cast in what is, in many ways, a modern equivalent of dickens' christmas carol in its sensibility.",1,0.999873,0.999873,Positive
+REV_1717,"The lines, the cuts, the audio, everything is wrong.  ",0,IMDb,0,False,"the lines, the cuts, the audio, everything is wrong.",0,0.000309,0.999691,Negative
+REV_1719,"Top line: Don't waste your time and money on this one, its as bad as it comes.  ",0,IMDb,1,True,"top line: don't waste your time and money on this one, its as bad as it comes.",0,0.006914,0.993086,Negative
+REV_1725,"Seriously, it's not worth wasting your, or your kid's time on.  ",0,IMDb,1,True,"seriously, it's not worth wasting your, or your kid's time on.",1,0.836516,0.836516,Positive
+REV_1729,Very nice and relaxing late night viewing.  ,1,IMDb,0,False,very nice and relaxing late night viewing.,1,0.999881,0.999881,Positive
+REV_1732,"It handles some tough issues with dignity and grace, and, of course, has (shocking spoiler here!  ",1,IMDb,0,False,"it handles some tough issues with dignity and grace, and, of course, has (shocking spoiler here!",1,0.97079,0.97079,Positive
+REV_1734,"The point is the journey, a journey that touches every member of the family.  ",1,IMDb,0,False,"the point is the journey, a journey that touches every member of the family.",1,0.999778,0.999778,Positive
+REV_1736,Nothing new there.  ,0,IMDb,1,True,nothing new there.,0,0.000423,0.999577,Negative
+REV_1743,"A very good film indeed, about great and unconditional love.  ",1,IMDb,0,False,"a very good film indeed, about great and unconditional love.",1,0.999888,0.999888,Positive
+REV_1745,"Emily Watson's character is very strong, and she has only to give a quick glance and you understand everything.  ",1,IMDb,0,False,"emily watson's character is very strong, and she has only to give a quick glance and you understand everything.",1,0.999746,0.999746,Positive
+REV_1755,It is rare when a film-maker takes the time to tell a worthy moral tale with care and love that doesn't fall into the trap of being overly syrupy or over indulgent.  ,1,IMDb,1,True,it is rare when a film-maker takes the time to tell a worthy moral tale with care and love that doesn't fall into the trap of being overly syrupy or over indulgent.,1,0.999677,0.999677,Positive
+REV_1763,The movie was very interesting from beginning to the end.  ,1,IMDb,0,False,the movie was very interesting from beginning to the end.,1,0.99951,0.99951,Positive
+REV_1778,The film has an ultra-cheap look to it.  ,0,IMDb,0,False,the film has an ultra-cheap look to it.,0,0.000789,0.999211,Negative
+REV_1779,The result is a film that just don't look right.  ,0,IMDb,1,True,the result is a film that just don't look right.,0,0.000187,0.999813,Negative
+REV_1784,But the duet between the astronaut and his doctor at the beginning of the movie is a perfect exchange if one considers that this movie was made well into the Cold War and the astronaut's biggest fear is that he has crashed in the USSR.  ,1,IMDb,0,False,but the duet between the astronaut and his doctor at the beginning of the movie is a perfect exchange if one considers that this movie was made well into the cold war and the astronaut's biggest fear is that he has crashed in the ussr.,1,0.99773,0.99773,Positive
+REV_1790,This is an extraordinary film.  ,1,IMDb,0,False,this is an extraordinary film.,1,0.999885,0.999885,Positive
+REV_1791,"As a courtroom drama, it's compelling, as an indictment on the American justice system, it's frightening.  ",1,IMDb,0,False,"as a courtroom drama, it's compelling, as an indictment on the american justice system, it's frightening.",1,0.999774,0.999774,Positive
+REV_1792,"This film highlights the fundamental flaws of the legal process, that it's not about discovering guilt or innocence, but rather, is about who presents better in court.  ",1,IMDb,1,True,"this film highlights the fundamental flaws of the legal process, that it's not about discovering guilt or innocence, but rather, is about who presents better in court.",1,0.94861,0.94861,Positive
+REV_1796,It was clear that she had the range and ability to pull off this part.  ,1,IMDb,0,False,it was clear that she had the range and ability to pull off this part.,1,0.99961,0.99961,Positive
+REV_1800,"How this piece of trash was ever released is beyond me: the acting, the story, the characters, the supposedly special effects, etc...it's ALL wrong.  ",0,IMDb,0,False,"how this piece of trash was ever released is beyond me: the acting, the story, the characters, the supposedly special effects, etc...it's all wrong.",0,0.000223,0.999777,Negative
+REV_1805,The attempts at humor were pitiful and story is so awful it dosen't bear thinking about which basically involves a Vulcan stealing the Enterprise to find god (seriously) I just didn't care about any of this film and oh not to mention Uhura does a belly dance to distract male guards.  ,0,IMDb,3,True,the attempts at humor were pitiful and story is so awful it dosen't bear thinking about which basically involves a vulcan stealing the enterprise to find god (seriously) i just didn't care about any of this film and oh not to mention uhura does a belly dance to distract male guards.,0,0.000399,0.999601,Negative
+REV_1807,The worst one of the series.  ,0,IMDb,0,False,the worst one of the series.,0,0.000223,0.999777,Negative
+REV_1813,"When Achille and Philippa beautifully sing a duet from ""Don Giovanni"" that perfectly describes their situation in the movie, you appreciate the subtle layers of this excellent film.  ",1,IMDb,0,False,"when achille and philippa beautifully sing a duet from ""don giovanni"" that perfectly describes their situation in the movie, you appreciate the subtle layers of this excellent film.",1,0.999878,0.999878,Positive
+REV_1814,The story unfolds in 18th century Jutland and the use of period music played on period instruments is just one more fine touch.  ,1,IMDb,0,False,the story unfolds in 18th century jutland and the use of period music played on period instruments is just one more fine touch.,1,0.99813,0.99813,Positive
+REV_1815,You share General Loewenhielm's exquisite joy in his partaking of the Cailles en Sarcophage even though you are just watching a movie - but you do wish for just a small sample to savor.  ,1,IMDb,0,False,you share general loewenhielm's exquisite joy in his partaking of the cailles en sarcophage even though you are just watching a movie - but you do wish for just a small sample to savor.,1,0.999485,0.999485,Positive
+REV_1836,It's very slow.  ,0,IMDb,0,False,it's very slow.,0,0.00036,0.99964,Negative
+REV_1837,Lot of holes in the plot: there's nothing about how he became the emperor; nothing about where he spend 20 years between his childhood and mature age.  ,0,IMDb,2,True,lot of holes in the plot: there's nothing about how he became the emperor; nothing about where he spend 20 years between his childhood and mature age.,0,0.000492,0.999508,Negative
+REV_1877,You could drive a semi truck into these holes!  ,0,IMDb,0,False,you could drive a semi truck into these holes!,0,0.000554,0.999446,Negative
+REV_1880,Dee Snider just plain sucks.  ,0,IMDb,0,False,dee snider just plain sucks.,0,0.001493,0.998507,Negative
+REV_1882,I was bored throughout the whole damn thing.  ,0,IMDb,0,False,i was bored throughout the whole damn thing.,0,0.000249,0.999751,Negative
+REV_1883,"The acting sucks, the music sucks, the script sucks, the pacing sucks, the special FX suck, the directing sucks... basically, this movie sucks.  ",0,IMDb,0,False,"the acting sucks, the music sucks, the script sucks, the pacing sucks, the special fx suck, the directing sucks... basically, this movie sucks.",0,0.000277,0.999723,Negative
+REV_1897,"I felt asleep the first time I watched it, so I can recommend it for insomniacs.  ",0,IMDb,0,False,"i felt asleep the first time i watched it, so i can recommend it for insomniacs.",0,0.003149,0.996851,Negative
+REV_1906,"One of the most boring,pointless movies I have ever seen.  ",0,IMDb,0,False,"one of the most boring,pointless movies i have ever seen.",0,0.000196,0.999804,Negative
+REV_1930,The movie is not completely perfect but 'Titta Di Girolamo' will stay with you for a long time after the vision of the movie.  ,1,IMDb,1,True,the movie is not completely perfect but 'titta di girolamo' will stay with you for a long time after the vision of the movie.,1,0.997429,0.997429,Positive
+REV_1933,The interplay between Martin and Emilio contains the same wonderful chemistry we saw in Wall Street with Martin and Charlie.  ,1,IMDb,0,False,the interplay between martin and emilio contains the same wonderful chemistry we saw in wall street with martin and charlie.,1,0.99987,0.99987,Positive
+REV_1936,"It never condescends, all the characters have good genuine hearts and believable problems.  ",1,IMDb,1,True,"it never condescends, all the characters have good genuine hearts and believable problems.",1,0.99986,0.99986,Positive
+REV_1938,"They are so easy to love, but even more easy to identify with.  ",1,IMDb,0,False,"they are so easy to love, but even more easy to identify with.",1,0.998445,0.998445,Positive
+REV_1939,This movie is great--especially if you enjoy visual arts.  ,1,IMDb,0,False,this movie is great--especially if you enjoy visual arts.,1,0.999876,0.999876,Positive
+REV_1940,The scenery that the two daughters paint and photograph are beautiful.  ,1,IMDb,0,False,the scenery that the two daughters paint and photograph are beautiful.,1,0.999889,0.999889,Positive
+REV_1947,Brilliance indeed.  ,1,IMDb,0,False,brilliance indeed.,1,0.999878,0.999878,Positive
+REV_1950,Simply beautiful.  ,1,IMDb,0,False,simply beautiful.,1,0.999875,0.999875,Positive
+REV_1959,I enjoyed it.  ,1,IMDb,0,False,i enjoyed it.,1,0.999875,0.999875,Positive
+REV_1965,"The writer, Gorman Bechard, undoubtedly did his homework because all references are industry and character-age appropriate.  ",1,IMDb,0,False,"the writer, gorman bechard, undoubtedly did his homework because all references are industry and character-age appropriate.",1,0.997364,0.997364,Positive
+REV_1968,Definitely worth seeing it's the sort of thought provoking film that forces you to question your own threshold of loneliness.  ,1,IMDb,0,False,definitely worth seeing it's the sort of thought provoking film that forces you to question your own threshold of loneliness.,1,0.999751,0.999751,Positive
+REV_1981,Judith Light is one of my favorite actresses and I think she does a superb job in this film!  ,1,IMDb,0,False,judith light is one of my favorite actresses and i think she does a superb job in this film!,1,0.999869,0.999869,Positive
+REV_1985,"She is as lovely as usual, this cutie!  ",1,IMDb,0,False,"she is as lovely as usual, this cutie!",1,0.999865,0.999865,Positive
+REV_1988,This movie is well-balanced with comedy and drama and I thoroughly enjoyed myself.  ,1,IMDb,0,False,this movie is well-balanced with comedy and drama and i thoroughly enjoyed myself.,1,0.999888,0.999888,Positive
+REV_1989,It was a riot to see Hugo Weaving play a sex-obsessed gay real estate salesman who uses his clients' houses for his trysts with the flaming Darren (Tom Hollander).  ,1,IMDb,0,False,it was a riot to see hugo weaving play a sex-obsessed gay real estate salesman who uses his clients' houses for his trysts with the flaming darren (tom hollander).,1,0.998381,0.998381,Positive
+REV_1991,"The opening sequence of this gem is a classic, and the cat n mouse games that follow are a delight to watch.  ",1,IMDb,0,False,"the opening sequence of this gem is a classic, and the cat n mouse games that follow are a delight to watch.",1,0.999878,0.999878,Positive
+REV_1997,"Unfortunately, any virtue in this film's production work was lost on a regrettable script.  ",0,IMDb,0,False,"unfortunately, any virtue in this film's production work was lost on a regrettable script.",0,0.000211,0.99979,Negative
+REV_1999,Exceptionally bad!  ,0,IMDb,0,False,exceptionally bad!,0,0.00023,0.99977,Negative
+REV_2004,Stopped by during the late May bank holiday off Rick Steve recommendation and loved it.,1,Yelp,0,False,stopped by during the late may bank holiday off rick steve recommendation and loved it.,1,0.99953,0.99953,Positive
+REV_2005,The selection on the menu was great and so were the prices.,1,Yelp,0,False,the selection on the menu was great and so were the prices.,1,0.999609,0.999609,Positive
+REV_2007,Honeslty it didn't taste THAT fresh.),0,Yelp,1,True,honeslty it didn't taste that fresh.),0,0.009022,0.990978,Negative
+REV_2009,The fries were great too.,1,Yelp,0,False,the fries were great too.,1,0.999723,0.999723,Positive
+REV_2012,Would not go back.,0,Yelp,1,True,would not go back.,0,0.002165,0.997835,Negative
+REV_2013,The cashier had no care what so ever on what I had to say it still ended up being wayyy overpriced.,0,Yelp,1,True,the cashier had no care what so ever on what i had to say it still ended up being wayyy overpriced.,0,0.00024,0.99976,Negative
+REV_2017,Highly recommended.,1,Yelp,0,False,highly recommended.,1,0.999844,0.999844,Positive
+REV_2022,"The food, amazing.",1,Yelp,0,False,"the food, amazing.",1,0.999884,0.999884,Positive
+REV_2024,I could care less... The interior is just beautiful.,1,Yelp,0,False,i could care less... the interior is just beautiful.,1,0.999847,0.999847,Positive
+REV_2025,So they performed.,1,Yelp,0,False,so they performed.,1,0.99804,0.99804,Positive
+REV_2026,That's right....the red velvet cake.....ohhh this stuff is so good.,1,Yelp,0,False,that's right....the red velvet cake.....ohhh this stuff is so good.,1,0.999868,0.999868,Positive
+REV_2029,"Took an hour to get our food only 4 tables in restaurant my food was Luke warm, Our sever was running around like he was totally overwhelmed.",0,Yelp,0,False,"took an hour to get our food only 4 tables in restaurant my food was luke warm, our sever was running around like he was totally overwhelmed.",0,0.043519,0.956481,Negative
+REV_2031,"Also there are combos like a burger, fries, and beer for 23 which is a decent deal.",1,Yelp,0,False,"also there are combos like a burger, fries, and beer for 23 which is a decent deal.",1,0.999468,0.999468,Positive
+REV_2038,"Poor service, the waiter made me feel like I was stupid every time he came to the table.",0,Yelp,0,False,"poor service, the waiter made me feel like i was stupid every time he came to the table.",0,0.000211,0.999789,Negative
+REV_2040,Service sucks.,0,Yelp,0,False,service sucks.,0,0.000248,0.999752,Negative
+REV_2052,He came running after us when he realized my husband had left his sunglasses on the table.,1,Yelp,0,False,he came running after us when he realized my husband had left his sunglasses on the table.,0,0.00255,0.99745,Negative
+REV_2060,"The ripped banana was not only ripped, but petrified and tasteless.",0,Yelp,1,True,"the ripped banana was not only ripped, but petrified and tasteless.",0,0.012374,0.987626,Negative
+REV_2072,"- Really, really good rice, all the time.",1,Yelp,0,False,"- really, really good rice, all the time.",1,0.999817,0.999817,Positive
+REV_2074,"It took over 30 min to get their milkshake, which was nothing more than chocolate milk.",0,Yelp,1,True,"it took over 30 min to get their milkshake, which was nothing more than chocolate milk.",0,0.001648,0.998352,Negative
+REV_2078,The sweet potato fries were very good and seasoned well.,1,Yelp,0,False,the sweet potato fries were very good and seasoned well.,1,0.999752,0.999752,Positive
+REV_2083,The turkey and roast beef were bland.,0,Yelp,0,False,the turkey and roast beef were bland.,0,0.000248,0.999752,Negative
+REV_2089,Omelets are to die for!,1,Yelp,0,False,omelets are to die for!,1,0.999153,0.999153,Positive
+REV_2090,Everything was fresh and delicious!,1,Yelp,0,False,everything was fresh and delicious!,1,0.999887,0.999887,Positive
+REV_2094,Best breakfast buffet!!!,1,Yelp,0,False,best breakfast buffet!!!,1,0.999821,0.999821,Positive
+REV_2095,say bye bye to your tip lady!,0,Yelp,0,False,say bye bye to your tip lady!,1,0.999725,0.999725,Positive
+REV_2097,Will be back again!,1,Yelp,0,False,will be back again!,1,0.999338,0.999338,Positive
+REV_2099,It was not good.,0,Yelp,1,True,it was not good.,0,0.000225,0.999776,Negative
+REV_2103,"Best Buffet in town, for the price you cannot beat it.",1,Yelp,1,True,"best buffet in town, for the price you cannot beat it.",1,0.99734,0.99734,Positive
+REV_2108,The ambience is wonderful and there is music playing.,1,Yelp,0,False,the ambience is wonderful and there is music playing.,1,0.999886,0.999886,Positive
+REV_2118,I've had better atmosphere.,0,Yelp,0,False,i've had better atmosphere.,0,0.005474,0.994526,Negative
+REV_2119,Kind of hard to mess up a steak but they did.,0,Yelp,0,False,kind of hard to mess up a steak but they did.,1,0.985678,0.985678,Positive
+REV_2121,I just don't know how this place managed to served the blandest food I have ever eaten when they are preparing Indian cuisine.,0,Yelp,1,True,i just don't know how this place managed to served the blandest food i have ever eaten when they are preparing indian cuisine.,0,0.000929,0.999071,Negative
+REV_2124,"The guys all had steaks, and our steak loving son who has had steak at the best and worst places said it was the best steak he's ever eaten.",1,Yelp,0,False,"the guys all had steaks, and our steak loving son who has had steak at the best and worst places said it was the best steak he's ever eaten.",1,0.998342,0.998342,Positive
+REV_2139,"He was extremely rude and really, there are so many other restaurants I would love to dine at during a weekend in Vegas.",0,Yelp,0,False,"he was extremely rude and really, there are so many other restaurants i would love to dine at during a weekend in vegas.",0,0.06639,0.93361,Negative
+REV_2144,And the red curry had so much bamboo shoots and wasn't very tasty to me.,0,Yelp,1,True,and the red curry had so much bamboo shoots and wasn't very tasty to me.,0,0.000343,0.999657,Negative
+REV_2145,Nice blanket of moz over top but i feel like this was done to cover up the subpar food.,1,Yelp,0,False,nice blanket of moz over top but i feel like this was done to cover up the subpar food.,0,0.002059,0.997941,Negative
+REV_2154,Crostini that came with the salad was stale.,0,Yelp,0,False,crostini that came with the salad was stale.,0,0.000225,0.999775,Negative
+REV_2162,I was seated immediately.,1,Yelp,0,False,i was seated immediately.,1,0.998923,0.998923,Positive
+REV_2167,This place is hands-down one of the best places to eat in the Phoenix metro area.,1,Yelp,0,False,this place is hands-down one of the best places to eat in the phoenix metro area.,1,0.999578,0.999578,Positive
+REV_2180,We literally sat there for 20 minutes with no one asking to take our order.,0,Yelp,1,True,we literally sat there for 20 minutes with no one asking to take our order.,0,0.004539,0.995461,Negative
+REV_2183,I dressed up to be treated so rudely!,0,Yelp,0,False,i dressed up to be treated so rudely!,0,0.009294,0.990706,Negative
+REV_2185,"Love this place, hits the spot when I want something healthy but not lacking in quantity or flavor.",1,Yelp,1,True,"love this place, hits the spot when i want something healthy but not lacking in quantity or flavor.",1,0.999854,0.999854,Positive
+REV_2191,you can watch them preparing the delicious food!),1,Yelp,0,False,you can watch them preparing the delicious food!),1,0.999789,0.999789,Positive
+REV_2192,Both of the egg rolls were fantastic.,1,Yelp,0,False,both of the egg rolls were fantastic.,1,0.999867,0.999867,Positive
+REV_2198,I've never been more insulted or felt disrespected.,0,Yelp,1,True,i've never been more insulted or felt disrespected.,0,0.056661,0.943339,Negative
+REV_2209,Must have been an off night at this place.,0,Yelp,0,False,must have been an off night at this place.,0,0.003321,0.996679,Negative
+REV_2210,"The sides are delish - mixed mushrooms, yukon gold puree, white corn - beateous.",1,Yelp,0,False,"the sides are delish - mixed mushrooms, yukon gold puree, white corn - beateous.",0,0.013902,0.986098,Negative
+REV_2214,Won't go back.,0,Yelp,1,True,won't go back.,0,0.036229,0.963771,Negative
+REV_2225,"It was either too cold, not enough flavor or just bad.",0,Yelp,1,True,"it was either too cold, not enough flavor or just bad.",0,0.00022,0.99978,Negative
+REV_2228,The folks at Otto always make us feel so welcome and special.,1,Yelp,0,False,the folks at otto always make us feel so welcome and special.,1,0.999882,0.999882,Positive
+REV_2233,Very very fun chef.,1,Yelp,0,False,very very fun chef.,1,0.999867,0.999867,Positive
+REV_2234,"Ordered a double cheeseburger & got a single patty that was falling apart (picture uploaded) Yeah, still sucks.",0,Yelp,0,False,"ordered a double cheeseburger & got a single patty that was falling apart (picture uploaded) yeah, still sucks.",0,0.000494,0.999506,Negative
+REV_2240,"Everyone is very attentive, providing excellent customer service.",1,Yelp,0,False,"everyone is very attentive, providing excellent customer service.",1,0.999846,0.999846,Positive
+REV_2243,By this time our side of the restaurant was almost empty so there was no excuse.,0,Yelp,1,True,by this time our side of the restaurant was almost empty so there was no excuse.,0,0.000259,0.999741,Negative
+REV_2246,-Drinks took close to 30 minutes to come out at one point.,0,Yelp,0,False,-drinks took close to 30 minutes to come out at one point.,0,0.005142,0.994858,Negative
+REV_2247,"Seriously flavorful delights, folks.",1,Yelp,0,False,"seriously flavorful delights, folks.",1,0.999887,0.999887,Positive
+REV_2255,Now the pizza itself was good the peanut sauce was very tasty.,1,Yelp,0,False,now the pizza itself was good the peanut sauce was very tasty.,1,0.999664,0.999664,Positive
+REV_2259,They know how to make them here.,1,Yelp,0,False,they know how to make them here.,1,0.999689,0.999689,Positive
+REV_2262,"I have been in more than a few bars in Vegas, and do not ever recall being charged for tap water.",0,Yelp,1,True,"i have been in more than a few bars in vegas, and do not ever recall being charged for tap water.",0,0.015469,0.984531,Negative
+REV_2270,"For a self proclaimed coffee cafe, I was wildly disappointed.",0,Yelp,0,False,"for a self proclaimed coffee cafe, i was wildly disappointed.",0,0.000293,0.999707,Negative
+REV_2288,We waited an hour for what was a breakfast I could have done 100 times better at home.,0,Yelp,0,False,we waited an hour for what was a breakfast i could have done 100 times better at home.,0,0.000632,0.999368,Negative
+REV_2289,This place is amazing!,1,Yelp,0,False,this place is amazing!,1,0.999884,0.999884,Positive
+REV_2293,"The staff is great, the food is delish, and they have an incredible beer selection.",1,Yelp,0,False,"the staff is great, the food is delish, and they have an incredible beer selection.",1,0.999844,0.999844,Positive
+REV_2304,Food was really boring.,0,Yelp,0,False,food was really boring.,0,0.000396,0.999604,Negative
+REV_2320,All the bread is made in-house!,1,Yelp,0,False,all the bread is made in-house!,1,0.70796,0.70796,Positive
+REV_2324,"A couple of months later, I returned and had an amazing meal.",1,Yelp,0,False,"a couple of months later, i returned and had an amazing meal.",1,0.999876,0.999876,Positive
+REV_2348,"Classy/warm atmosphere, fun and fresh appetizers, succulent steaks (Baseball steak!!!!!",1,Yelp,0,False,"classy/warm atmosphere, fun and fresh appetizers, succulent steaks (baseball steak!!!!!",1,0.999809,0.999809,Positive
+REV_2350,"I have eaten here multiple times, and each time the food was delicious.",1,Yelp,0,False,"i have eaten here multiple times, and each time the food was delicious.",1,0.999803,0.999803,Positive
+REV_2370,He deserves 5 stars.,1,Yelp,0,False,he deserves 5 stars.,1,0.997105,0.997105,Positive
+REV_2373,"The dining space is tiny, but elegantly decorated and comfortable.",1,Yelp,0,False,"the dining space is tiny, but elegantly decorated and comfortable.",1,0.999865,0.999865,Positive
+REV_2377,I took back my money and got outta there.,0,Yelp,0,False,i took back my money and got outta there.,0,0.029075,0.970925,Negative
+REV_2384,The food was terrible.,0,Yelp,0,False,the food was terrible.,0,0.000809,0.999191,Negative
+REV_2387,I will come back here every time I'm in Vegas.,1,Yelp,0,False,i will come back here every time i'm in vegas.,1,0.999029,0.999029,Positive
+REV_2391,"If you want healthy authentic or ethic food, try this place.",1,Yelp,0,False,"if you want healthy authentic or ethic food, try this place.",1,0.890856,0.890856,Positive
+REV_2392,I will continue to come here on ladies night andddd date night ... highly recommend this place to anyone who is in the area (;,1,Yelp,0,False,i will continue to come here on ladies night andddd date night ... highly recommend this place to anyone who is in the area (;,1,0.999746,0.999746,Positive
+REV_2394,We walked away stuffed and happy about our first Vegas buffet experience.,1,Yelp,0,False,we walked away stuffed and happy about our first vegas buffet experience.,1,0.998919,0.998919,Positive
+REV_2398,Kids pizza is always a hit too with lots of great side dish options for the kiddos!,1,Yelp,0,False,kids pizza is always a hit too with lots of great side dish options for the kiddos!,1,0.998343,0.998343,Positive
+REV_2404,"Great place to eat, reminds me of the little mom and pop shops in the San Francisco Bay Area.",1,Yelp,0,False,"great place to eat, reminds me of the little mom and pop shops in the san francisco bay area.",1,0.999879,0.999879,Positive
+REV_2411,I don't know what kind it is but they have the best iced tea.,1,Yelp,1,True,i don't know what kind it is but they have the best iced tea.,1,0.999742,0.999742,Positive
+REV_2419,First time going but I think I will quickly become a regular.,1,Yelp,0,False,first time going but i think i will quickly become a regular.,1,0.995969,0.995969,Positive
+REV_2421,From what my dinner companions told me...everything was very fresh with nice texture and taste.,1,Yelp,0,False,from what my dinner companions told me...everything was very fresh with nice texture and taste.,1,0.999885,0.999885,Positive
+REV_2422,"On the ground, right next to our table was a large, smeared, been-stepped-in-and-tracked-everywhere pile of green bird poop.",0,Yelp,0,False,"on the ground, right next to our table was a large, smeared, been-stepped-in-and-tracked-everywhere pile of green bird poop.",0,0.000933,0.999067,Negative
+REV_2423,"Furthermore, you can't even find hours of operation on the website!",0,Yelp,1,True,"furthermore, you can't even find hours of operation on the website!",0,0.00075,0.99925,Negative
+REV_2427,This is some seriously good pizza and I'm an expert/connisseur on the topic.,1,Yelp,0,False,this is some seriously good pizza and i'm an expert/connisseur on the topic.,1,0.999791,0.999791,Positive
+REV_2428,Waiter was a jerk.,0,Yelp,0,False,waiter was a jerk.,0,0.004408,0.995592,Negative
+REV_2438,I like Steiners because it's dark and it feels like a bar.,1,Yelp,0,False,i like steiners because it's dark and it feels like a bar.,0,0.037998,0.962002,Negative
+REV_2440,"If you're not familiar, check it out.",1,Yelp,1,True,"if you're not familiar, check it out.",1,0.99872,0.99872,Positive
+REV_2455,The last 3 times I had lunch here has been bad.,0,Yelp,0,False,the last 3 times i had lunch here has been bad.,0,0.000271,0.999729,Negative
+REV_2462,The vanilla ice cream was creamy and smooth while the profiterole (choux) pastry was fresh enough.,1,Yelp,0,False,the vanilla ice cream was creamy and smooth while the profiterole (choux) pastry was fresh enough.,1,0.997667,0.997667,Positive
+REV_2474,Don't waste your time here.,0,Yelp,1,True,don't waste your time here.,1,0.85598,0.85598,Positive
+REV_2484,The selection of food was not the best.,0,Yelp,1,True,the selection of food was not the best.,0,0.000503,0.999497,Negative
+REV_2492,The menu had so much good stuff on it i could not decide!,1,Yelp,1,True,the menu had so much good stuff on it i could not decide!,1,0.973504,0.973504,Positive
+REV_2497,The pancake was also really good and pretty large at that.,1,Yelp,0,False,the pancake was also really good and pretty large at that.,1,0.999869,0.999869,Positive
+REV_2505,The waitress and manager are so friendly.,1,Yelp,0,False,the waitress and manager are so friendly.,1,0.999778,0.999778,Positive
+REV_2506,I would not recommend this place.,0,Yelp,1,True,i would not recommend this place.,0,0.013788,0.986212,Negative
+REV_2508,My gyro was basically lettuce only.,0,Yelp,0,False,my gyro was basically lettuce only.,0,0.002697,0.997303,Negative
+REV_2518,"At first glance it is a lovely bakery cafe - nice ambiance, clean, friendly staff.",1,Yelp,0,False,"at first glance it is a lovely bakery cafe - nice ambiance, clean, friendly staff.",1,0.999813,0.999813,Positive
+REV_2535,Terrible management.,0,Yelp,0,False,terrible management.,0,0.000301,0.999699,Negative
+REV_2540,The steak and the shrimp are in my opinion the best entrees at GC.,1,Yelp,0,False,the steak and the shrimp are in my opinion the best entrees at gc.,1,0.999502,0.999502,Positive
+REV_2541,I had the opportunity today to sample your amazing pizzas!,1,Yelp,0,False,i had the opportunity today to sample your amazing pizzas!,1,0.999532,0.999532,Positive
+REV_2549,The desserts were a bit strange.,0,Yelp,0,False,the desserts were a bit strange.,0,0.116184,0.883816,Negative
+REV_2552,Nice ambiance.,1,Yelp,0,False,nice ambiance.,1,0.999866,0.999866,Positive
+REV_2554,I guess maybe we went on an off night but it was disgraceful.,0,Yelp,0,False,i guess maybe we went on an off night but it was disgraceful.,0,0.000289,0.999711,Negative
+REV_2561,My salad had a bland vinegrette on the baby greens and hearts of Palm.,0,Yelp,0,False,my salad had a bland vinegrette on the baby greens and hearts of palm.,0,0.001094,0.998906,Negative
+REV_2565,Generous portions and great taste.,1,Yelp,0,False,generous portions and great taste.,1,0.999881,0.999881,Positive
+REV_2566,I will never go back to this place and will never ever recommended this place to anyone!,0,Yelp,2,True,i will never go back to this place and will never ever recommended this place to anyone!,1,0.921918,0.921918,Positive
+REV_2569,AN HOUR... seriously?,0,Yelp,0,False,an hour... seriously?,0,0.251248,0.748752,Negative
+REV_2577,I swung in to give them a try but was deeply disappointed.,0,Yelp,0,False,i swung in to give them a try but was deeply disappointed.,0,0.001881,0.998119,Negative
+REV_2581,Boy was that sucker dry!!.,0,Yelp,0,False,boy was that sucker dry!!.,0,0.001169,0.99883,Negative
+REV_2584,Their steaks are 100% recommended!,1,Yelp,0,False,their steaks are 100% recommended!,1,0.999417,0.999417,Positive
+REV_2586,Great food and great service in a clean and friendly setting.,1,Yelp,0,False,great food and great service in a clean and friendly setting.,1,0.999882,0.999882,Positive
+REV_2597,I got home to see the driest damn wings ever!,0,Yelp,0,False,i got home to see the driest damn wings ever!,1,0.998294,0.998294,Positive
+REV_2600,Not good for the money.,0,Yelp,1,True,not good for the money.,0,0.000191,0.999809,Negative
+REV_2602,"We got sitting fairly fast, but, ended up waiting 40 minutes just to place our order, another 30 minutes before the food arrived.",0,Yelp,0,False,"we got sitting fairly fast, but, ended up waiting 40 minutes just to place our order, another 30 minutes before the food arrived.",0,0.001115,0.998885,Negative
+REV_2611,!....THE OWNERS REALLY REALLY need to quit being soooooo cheap let them wrap my freaking sandwich in two papers not one!,0,Yelp,1,True,!....the owners really really need to quit being soooooo cheap let them wrap my freaking sandwich in two papers not one!,0,0.001912,0.998088,Negative
+REV_2633,"Same evening, him and I are both drastically sick.",0,Yelp,0,False,"same evening, him and i are both drastically sick.",0,0.001314,0.998686,Negative
+REV_2640,This is a good joint.,1,Yelp,0,False,this is a good joint.,1,0.999865,0.999865,Positive
+REV_2645,This place has a lot of promise but fails to deliver.,0,Yelp,0,False,this place has a lot of promise but fails to deliver.,0,0.000485,0.999515,Negative
+REV_2647,What a mistake.,0,Yelp,0,False,what a mistake.,0,0.000202,0.999798,Negative
+REV_2657,Hands down my favorite Italian restaurant!,1,Yelp,0,False,hands down my favorite italian restaurant!,1,0.819241,0.819241,Positive
+REV_2665,Eclectic selection.,1,Yelp,0,False,eclectic selection.,1,0.998455,0.998455,Positive
+REV_2672,I promise they won't disappoint.,1,Yelp,1,True,i promise they won't disappoint.,1,0.99874,0.99874,Positive
+REV_2674,What a great double cheeseburger!,1,Yelp,0,False,what a great double cheeseburger!,1,0.999377,0.999377,Positive
+REV_2675,Awesome service and food.,1,Yelp,0,False,awesome service and food.,1,0.999883,0.999883,Positive
+REV_2678,The plantains were the worst I've ever tasted.,0,Yelp,0,False,the plantains were the worst i've ever tasted.,0,0.00021,0.99979,Negative
+REV_2686,Total brunch fail.,0,Yelp,0,False,total brunch fail.,0,0.000213,0.999787,Negative
+REV_2697,"We had so much to say about the place before we walked in that he expected it to be amazing, but was quickly disappointed.",0,Yelp,0,False,"we had so much to say about the place before we walked in that he expected it to be amazing, but was quickly disappointed.",0,0.000862,0.999138,Negative
+REV_2698,I was mortified.,0,Yelp,0,False,i was mortified.,0,0.000399,0.999601,Negative
+REV_2699,"Needless to say, we will never be back here again.",0,Yelp,1,True,"needless to say, we will never be back here again.",0,0.006871,0.993129,Negative
+REV_2704,Our server was very nice and attentive as were the other serving staff.,1,Yelp,0,False,our server was very nice and attentive as were the other serving staff.,1,0.999217,0.999217,Positive
+REV_2712,Not my thing.,0,Yelp,1,True,not my thing.,0,0.000576,0.999424,Negative
+REV_2715,"I loved the grilled pizza, reminded me of legit Italian pizza.",1,Yelp,0,False,"i loved the grilled pizza, reminded me of legit italian pizza.",1,0.999576,0.999576,Positive
+REV_2721,"Cute, quaint, simple, honest.",1,Yelp,0,False,"cute, quaint, simple, honest.",1,0.99988,0.99988,Positive
+REV_2724,Special thanks to Dylan T. for the recommendation on what to order :) All yummy for my tummy.,1,Yelp,0,False,special thanks to dylan t. for the recommendation on what to order :) all yummy for my tummy.,1,0.999035,0.999035,Positive
+REV_2731,"The food was barely lukewarm, so it must have been sitting waiting for the server to bring it out to us.",0,Yelp,1,True,"the food was barely lukewarm, so it must have been sitting waiting for the server to bring it out to us.",0,0.003605,0.996395,Negative
+REV_2732,Ryan's Bar is definitely one Edinburgh establishment I won't be revisiting.,0,Yelp,1,True,ryan's bar is definitely one edinburgh establishment i won't be revisiting.,1,0.99689,0.99689,Positive
+REV_2741,The restaurant is very clean and has a family restaurant feel to it.,1,Yelp,0,False,the restaurant is very clean and has a family restaurant feel to it.,1,0.999275,0.999275,Positive
+REV_2742,It was way over fried.,0,Yelp,0,False,it was way over fried.,0,0.001972,0.998028,Negative
+REV_2750,Wonderful lil tapas and the ambience made me feel all warm and fuzzy inside.,1,Yelp,0,False,wonderful lil tapas and the ambience made me feel all warm and fuzzy inside.,1,0.99989,0.99989,Positive
+REV_2753,"Level 5 spicy was perfect, where spice didn't over-whelm the soup.",1,Yelp,1,True,"level 5 spicy was perfect, where spice didn't over-whelm the soup.",1,0.99976,0.99976,Positive
+REV_2754,We were sat right on time and our server from the get go was FANTASTIC!,1,Yelp,0,False,we were sat right on time and our server from the get go was fantastic!,1,0.999744,0.999744,Positive
+REV_2756,"When I'm on this side of town, this will definitely be a spot I'll hit up again!",1,Yelp,0,False,"when i'm on this side of town, this will definitely be a spot i'll hit up again!",1,0.999802,0.999802,Positive
+REV_2762,The place was not clean and the food oh so stale!,0,Yelp,1,True,the place was not clean and the food oh so stale!,0,0.00019,0.99981,Negative
+REV_2768,The block was amazing.,1,Yelp,0,False,the block was amazing.,1,0.999881,0.999881,Positive
+REV_2769,"It's close to my house, it's low-key, non-fancy, affordable prices, good food.",1,Yelp,0,False,"it's close to my house, it's low-key, non-fancy, affordable prices, good food.",1,0.999462,0.999462,Positive
+REV_2770,* Both the Hot & Sour & the Egg Flower Soups were absolutely 5 Stars!,1,Yelp,0,False,* both the hot & sour & the egg flower soups were absolutely 5 stars!,1,0.999288,0.999288,Positive
+REV_2771,My sashimi was poor quality being soggy and tasteless.,0,Yelp,0,False,my sashimi was poor quality being soggy and tasteless.,0,0.000251,0.999749,Negative
+REV_2772,Great time - family dinner on a Sunday night.,1,Yelp,0,False,great time - family dinner on a sunday night.,1,0.999874,0.999874,Positive
+REV_2773,"the food is not tasty at all, not to say its ""real traditional Hunan style"".",0,Yelp,2,True,"the food is not tasty at all, not to say its ""real traditional hunan style"".",0,0.000332,0.999668,Negative
+REV_2776,Their frozen margaritas are WAY too sugary for my taste.,0,Yelp,0,False,their frozen margaritas are way too sugary for my taste.,0,0.000534,0.999466,Negative
+REV_2783,"Perfect for someone (me) who only likes beer ice cold, or in this case, even colder.",1,Yelp,0,False,"perfect for someone (me) who only likes beer ice cold, or in this case, even colder.",1,0.998256,0.998256,Positive
+REV_2794,The classic Maine Lobster Roll was fantastic.,1,Yelp,0,False,the classic maine lobster roll was fantastic.,1,0.999844,0.999844,Positive
+REV_2795,"My brother in law who works at the mall ate here same day, and guess what he was sick all night too.",0,Yelp,0,False,"my brother in law who works at the mall ate here same day, and guess what he was sick all night too.",0,0.000642,0.999358,Negative
+REV_2806,"I had high hopes for this place since the burgers are cooked over a charcoal grill, but unfortunately the taste fell flat, way flat.",0,Yelp,0,False,"i had high hopes for this place since the burgers are cooked over a charcoal grill, but unfortunately the taste fell flat, way flat.",0,0.000228,0.999772,Negative
+REV_2812,The service was terrible though.,0,Yelp,0,False,the service was terrible though.,0,0.000547,0.999453,Negative
+REV_2813,"This place is overpriced, not consistent with their boba, and it really is OVERPRICED!",0,Yelp,1,True,"this place is overpriced, not consistent with their boba, and it really is overpriced!",0,0.000207,0.999793,Negative
+REV_2817,The food was terrible.,0,Yelp,0,False,the food was terrible.,0,0.000809,0.999191,Negative
+REV_2819,It kept getting worse and worse so now I'm officially done.,0,Yelp,0,False,it kept getting worse and worse so now i'm officially done.,0,0.001319,0.998681,Negative
+REV_2820,This place should honestly be blown up.,0,Yelp,0,False,this place should honestly be blown up.,0,0.000427,0.999573,Negative
+REV_2824,The crêpe was delicate and thin and moist.,1,Yelp,0,False,the crêpe was delicate and thin and moist.,1,0.99769,0.99769,Positive
+REV_2827,Food quality has been horrible.,0,Yelp,0,False,food quality has been horrible.,0,0.000653,0.999347,Negative
+REV_2829,The service here is fair at best.,0,Yelp,0,False,the service here is fair at best.,1,0.996841,0.996841,Positive
+REV_2831,Do yourself a favor and stay away from this dish.,0,Yelp,0,False,do yourself a favor and stay away from this dish.,0,0.176334,0.823666,Negative
+REV_2833,No one at the table thought the food was above average or worth the wait that we had for it.,0,Yelp,1,True,no one at the table thought the food was above average or worth the wait that we had for it.,0,0.006411,0.993589,Negative
+REV_2834,"Best service and food ever, Maria our server was so good and friendly she made our day.",1,Yelp,0,False,"best service and food ever, maria our server was so good and friendly she made our day.",1,0.999857,0.999857,Positive
+REV_2837,Just had lunch here and had a great experience.,1,Yelp,0,False,just had lunch here and had a great experience.,1,0.999807,0.999807,Positive
+REV_2845,We could not believe how dirty the oysters were!,0,Yelp,1,True,we could not believe how dirty the oysters were!,0,0.000536,0.999464,Negative
+REV_2847,I would not recommend this place.,0,Yelp,1,True,i would not recommend this place.,0,0.013788,0.986212,Negative
+REV_2851,the potatoes were great and so was the biscuit.,1,Yelp,0,False,the potatoes were great and so was the biscuit.,1,0.998929,0.998929,Positive
+REV_2856,My fella got the huevos rancheros and they didn't look too appealing.,0,Yelp,1,True,my fella got the huevos rancheros and they didn't look too appealing.,1,0.994602,0.994602,Positive
+REV_2859,I probably won't be coming back here.,0,Yelp,1,True,i probably won't be coming back here.,0,0.001935,0.998065,Negative
+REV_2864,I love their fries and their beans.,1,Yelp,0,False,i love their fries and their beans.,1,0.999779,0.999779,Positive
+REV_2866,"They have a plethora of salads and sandwiches, and everything I've tried gets my seal of approval.",1,Yelp,0,False,"they have a plethora of salads and sandwiches, and everything i've tried gets my seal of approval.",1,0.999377,0.999377,Positive
+REV_2869,"The service was great, even the manager came and helped with our table.",1,Yelp,0,False,"the service was great, even the manager came and helped with our table.",1,0.999852,0.999852,Positive
+REV_2870,The feel of the dining room was more college cooking course than high class dining and the service was slow at best.,0,Yelp,0,False,the feel of the dining room was more college cooking course than high class dining and the service was slow at best.,0,0.000733,0.999267,Negative
+REV_2872,this is the worst sushi i have ever eat besides Costco's.,0,Yelp,0,False,this is the worst sushi i have ever eat besides costco's.,0,0.000214,0.999786,Negative
+REV_2884,I ordered Albondigas soup - which was just warm - and tasted like tomato soup with frozen meatballs.,0,Yelp,0,False,i ordered albondigas soup - which was just warm - and tasted like tomato soup with frozen meatballs.,0,0.034459,0.965541,Negative
+REV_2900,"Overall, a great experience.",1,Yelp,0,False,"overall, a great experience.",1,0.999882,0.999882,Positive
+REV_2904,"And the drinks are WEAK, people!",0,Yelp,0,False,"and the drinks are weak, people!",0,0.0003,0.9997,Negative
+REV_2907,After the disappointing dinner we went elsewhere for dessert.,0,Yelp,0,False,after the disappointing dinner we went elsewhere for dessert.,0,0.001947,0.998053,Negative
+REV_2908,The chips and sals a here is amazing!!!!!!!!!!!!!!!!!!!,1,Yelp,0,False,the chips and sals a here is amazing!!!!!!!!!!!!!!!!!!!,1,0.999833,0.999833,Positive
+REV_2919,They brought a fresh batch of fries and I was thinking yay something warm but no!,0,Yelp,1,True,they brought a fresh batch of fries and i was thinking yay something warm but no!,0,0.046198,0.953802,Negative
+REV_2930,Disappointing experience.,0,Yelp,0,False,disappointing experience.,0,0.000194,0.999806,Negative
+REV_2931,"The food is about on par with Denny's, which is to say, not good at all.",0,Yelp,1,True,"the food is about on par with denny's, which is to say, not good at all.",0,0.000447,0.999553,Negative
+REV_2942,Probably not in a hurry to go back.,0,Yelp,1,True,probably not in a hurry to go back.,0,0.00586,0.99414,Negative
+REV_2943,very slow at seating even with reservation.,0,Yelp,0,False,very slow at seating even with reservation.,0,0.000237,0.999763,Negative
+REV_2944,Not good by any stretch of the imagination.,0,Yelp,1,True,not good by any stretch of the imagination.,0,0.000224,0.999776,Negative
+REV_2948,I was VERY disappointed!!,0,Yelp,0,False,i was very disappointed!!,0,0.000239,0.999761,Negative
+REV_2954,Con: spotty service.,0,Yelp,0,False,con: spotty service.,0,0.000305,0.999695,Negative
+REV_2965,Del Taco is pretty nasty and should be avoided if possible.,0,Yelp,0,False,del taco is pretty nasty and should be avoided if possible.,0,0.000396,0.999604,Negative
+REV_2969,We've have gotten a much better service from the pizza place next door than the services we received from this restaurant.,0,Yelp,0,False,we've have gotten a much better service from the pizza place next door than the services we received from this restaurant.,0,0.000845,0.999155,Negative
+REV_2973,"Unfortunately, it only set us up for disapppointment with our entrees.",0,Yelp,0,False,"unfortunately, it only set us up for disapppointment with our entrees.",0,0.001601,0.998399,Negative
+REV_2976,What happened next was pretty....off putting.,0,Yelp,0,False,what happened next was pretty....off putting.,0,0.00034,0.99966,Negative
+REV_2977,"too bad cause I know it's family owned, I really wanted to like this place.",0,Yelp,0,False,"too bad cause i know it's family owned, i really wanted to like this place.",1,0.992161,0.992161,Positive
+REV_2993,A lady at the table next to us found a live green caterpillar In her salad.,0,Yelp,0,False,a lady at the table next to us found a live green caterpillar in her salad.,1,0.88021,0.88021,Positive
+REV_2994,the presentation of the food was awful.,0,Yelp,0,False,the presentation of the food was awful.,0,0.000221,0.999779,Negative

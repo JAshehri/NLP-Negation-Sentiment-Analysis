@@ -1,0 +1,121 @@
+﻿review_id,review_text,sentiment,source,negation_cue_count,contains_negation,duplicate_group,vader_compound,vader_prediction,is_correct
+REV_0013,If the two were seperated by a mere 5+ ft I started to notice excessive static and garbled sound from the headset.,0,Amazon,0,False,if the two were seperated by a mere 5+ ft i started to notice excessive static and garbled sound from the headset.,0.0,1,False
+REV_0024,I have yet to run this new battery below two bars and that's three days without charging.,1,Amazon,1,True,i have yet to run this new battery below two bars and that's three days without charging.,0.0,1,True
+REV_0031,"This is a simple little phone to use, but the breakage is unacceptible.",0,Amazon,0,False,"this is a simple little phone to use, but the breakage is unacceptible.",0.0,1,False
+REV_0084,The battery runs down quickly.,0,Amazon,0,False,the battery runs down quickly.,0.0,1,False
+REV_0098,I found this product to be waaay too big.,0,Amazon,0,False,i found this product to be waaay too big.,0.0,1,False
+REV_0105,I received my supposedly new motorola 375 and apparently there was not a match between the phone and the charger.,0,Amazon,1,True,i received my supposedly new motorola 375 and apparently there was not a match between the phone and the charger.,0.0,1,False
+REV_0125,Gets the job done.,1,Amazon,0,False,gets the job done.,0.0,1,True
+REV_0128,it did not work in my cell phone plug i am very up set with the charger!.,0,Amazon,1,True,it did not work in my cell phone plug i am very up set with the charger!.,0.0,1,False
+REV_0130,The BT headset was such a disapoinment.,0,Amazon,0,False,the bt headset was such a disapoinment.,0.0,1,False
+REV_0149,Items stated as included from the description ARE NOT INCLUDED.,0,Amazon,1,True,items stated as included from the description are not included.,0.0,1,False
+REV_0181,Don't buy this product.,0,Amazon,1,True,don't buy this product.,0.0,1,False
+REV_0186,Incredible!.,1,Amazon,0,False,incredible!.,0.0,1,True
+REV_0196,"Light weight, I hardly notice it is there.",1,Amazon,1,True,"light weight, i hardly notice it is there.",0.0,1,True
+REV_0210,We are sending it back.,0,Amazon,0,False,we are sending it back.,0.0,1,False
+REV_0242,the phone was unusable and was not new.,0,Amazon,1,True,the phone was unusable and was not new.,0.0,1,False
+REV_0249,Internet is excrutiatingly slow.,0,Amazon,0,False,internet is excrutiatingly slow.,0.0,1,False
+REV_0288,Piece of Junk.,0,Amazon,0,False,piece of junk.,0.0,1,False
+REV_0294,DO NOT PURCHASE THIS PHONE.,0,Amazon,1,True,do not purchase this phone.,0.0,1,False
+REV_0303,Someone shouldve invented this sooner.,1,Amazon,0,False,someone shouldve invented this sooner.,0.0,1,True
+REV_0397,"Using all earpieces, left or right, this thing will not stay on my ear.",0,Amazon,1,True,"using all earpieces, left or right, this thing will not stay on my ear.",0.0,1,False
+REV_0452,Portable and it works.,1,Amazon,0,False,portable and it works.,0.0,1,True
+REV_0478,The volume switch rocketed out of the unit to a destination unknown.,0,Amazon,0,False,the volume switch rocketed out of the unit to a destination unknown.,0.0,1,False
+REV_0497,Works as described.,1,Amazon,0,False,works as described.,0.0,1,True
+REV_0508,The holster that arrived did not match the photo in the ad.,0,Amazon,1,True,the holster that arrived did not match the photo in the ad.,0.0,1,False
+REV_0510,"As an earlier review noted, plug in this charger and nothing happens.",0,Amazon,1,True,"as an earlier review noted, plug in this charger and nothing happens.",0.0,1,False
+REV_0516,Mobile Phone Tools are a must have.,1,Amazon,0,False,mobile phone tools are a must have.,0.0,1,True
+REV_0528,The noise shield is incrediable.,1,Amazon,0,False,the noise shield is incrediable.,0.0,1,True
+REV_0544,Don't buy this product.,0,Amazon,1,True,don't buy this product.,0.0,1,False
+REV_0647,Phone is sturdy as all nokia bar phones are.,1,Amazon,0,False,phone is sturdy as all nokia bar phones are.,0.0,1,True
+REV_0702,You can't beat the price on these.,1,Amazon,1,True,you can't beat the price on these.,0.0,1,True
+REV_0725,"In the span of an hour, I had two people exclaim ""Whoa - is that the new phone on TV?!?",1,Amazon,0,False,"in the span of an hour, i had two people exclaim ""whoa - is that the new phone on tv?!?",0.0,1,True
+REV_0734,Arrived quickly and much less expensive than others being sold.,1,Amazon,0,False,arrived quickly and much less expensive than others being sold.,0.0,1,True
+REV_0758,The nano stated it.My son was dissapointed.,0,Amazon,0,False,the nano stated it.my son was dissapointed.,0.0,1,False
+REV_0766,in addition it feels &amp; looks as if the phone is all lightweight cheap plastic.,0,Amazon,0,False,in addition it feels &amp; looks as if the phone is all lightweight cheap plastic.,0.0,1,False
+REV_0787,They work about 2 weeks then break.,0,Amazon,0,False,they work about 2 weeks then break.,0.0,1,False
+REV_0829,Doesn't Work.,0,Amazon,1,True,doesn't work.,0.0,1,False
+REV_0848,Very unreliable service from T-mobile !,0,Amazon,0,False,very unreliable service from t-mobile !,0.0,1,False
+REV_0861,Last time buying from you.,0,Amazon,0,False,last time buying from you.,0.0,1,False
+REV_0899,Everything about this product is wrong.First,0,Amazon,0,False,everything about this product is wrong.first,0.0,1,False
+REV_0909,"I can hear while I'm driving in the car, and usually don't even have to put it on it's loudest setting.",1,Amazon,1,True,"i can hear while i'm driving in the car, and usually don't even have to put it on it's loudest setting.",0.0,1,True
+REV_0910,Seller shipped quickly and much cheaper than the competitors.,1,Amazon,0,False,seller shipped quickly and much cheaper than the competitors.,0.0,1,True
+REV_0916,So I had to take the battery out of the phone put it all back together and then restart it.,0,Amazon,0,False,so i had to take the battery out of the phone put it all back together and then restart it.,0.0,1,False
+REV_0920,"Saggy, floppy piece of junk.",0,Amazon,0,False,"saggy, floppy piece of junk.",0.0,1,False
+REV_0934,Does not charge the Cingular (ATT) 8525 phone.,0,Amazon,1,True,does not charge the cingular (att) 8525 phone.,0.0,1,False
+REV_0937,I kept catching the cable on the seat and I had to pull the phone out to turn it on an off.,0,Amazon,0,False,i kept catching the cable on the seat and i had to pull the phone out to turn it on an off.,0.0,1,False
+REV_0956,Buttons are too small.,0,Amazon,0,False,buttons are too small.,0.0,1,False
+REV_1009,A bit predictable.  ,0,IMDb,0,False,a bit predictable.,0.0,1,False
+REV_1024,"It's quite simply the highest, most superlative form of cinema imaginable.  ",1,IMDb,0,False,"it's quite simply the highest, most superlative form of cinema imaginable.",0.0,1,True
+REV_1031,"There are massive levels, massive unlockable characters... it's just a massive game.  ",1,IMDb,0,False,"there are massive levels, massive unlockable characters... it's just a massive game.",0.0,1,True
+REV_1037,This game rocks.  ,1,IMDb,0,False,this game rocks.,0.0,1,True
+REV_1061,I sat riveted to the TV screen.  ,1,IMDb,0,False,i sat riveted to the tv screen.,0.0,1,True
+REV_1139,"I saw ""Mirrormask"" last night and it was an unsatisfactory experience.  ",0,IMDb,0,False,"i saw ""mirrormask"" last night and it was an unsatisfactory experience.",0.0,1,False
+REV_1166,NOBODY identifies with these characters because they're all cardboard cutouts and stereotypes (or predictably reverse-stereotypes).  ,0,IMDb,1,True,nobody identifies with these characters because they're all cardboard cutouts and stereotypes (or predictably reverse-stereotypes).,0.0,1,False
+REV_1200,The film is way too long.  ,0,IMDb,0,False,the film is way too long.,0.0,1,False
+REV_1233,The character developments also lacked in depth.  ,0,IMDb,0,False,the character developments also lacked in depth.,0.0,1,False
+REV_1292,Rating: 1 out of 10.  ,0,IMDb,0,False,rating: 1 out of 10.,0.0,1,False
+REV_1327,It is not just a cult... it is a cult CLASSIC.  ,1,IMDb,1,True,it is not just a cult... it is a cult classic.,0.0,1,True
+REV_1335,In particular the relationship between the bakery assistant and the waitress just didn't work for me at all.  ,0,IMDb,1,True,in particular the relationship between the bakery assistant and the waitress just didn't work for me at all.,0.0,1,False
+REV_1356,I must say I have taped most of the episodes and i find myself watching them over and over again.  ,1,IMDb,0,False,i must say i have taped most of the episodes and i find myself watching them over and over again.,0.0,1,True
+REV_1476,The dialogue is composed of things that make little sense.  ,0,IMDb,0,False,the dialogue is composed of things that make little sense.,0.0,1,False
+REV_1506,About ten minutes into this film I started having second thoughts.  ,0,IMDb,0,False,about ten minutes into this film i started having second thoughts.,0.0,1,False
+REV_1633,I'll give this film 10 out of 10!  ,1,IMDb,0,False,i'll give this film 10 out of 10!,0.0,1,True
+REV_1666,"Unless you're just out to visually ""collect"" all extant films of Austen's work, you can skip this one.  ",0,IMDb,0,False,"unless you're just out to visually ""collect"" all extant films of austen's work, you can skip this one.",0.0,1,False
+REV_1670,Then the film just dropped the ball.  ,0,IMDb,0,False,then the film just dropped the ball.,0.0,1,False
+REV_1674,All of the main players are mesmerising.  ,1,IMDb,0,False,all of the main players are mesmerising.,0.0,1,True
+REV_1688,10 out of 10 stars.  ,1,IMDb,0,False,10 out of 10 stars.,0.0,1,True
+REV_1693,This is one of Peter Watkins most accessible films.  ,1,IMDb,0,False,this is one of peter watkins most accessible films.,0.0,1,True
+REV_1734,"The point is the journey, a journey that touches every member of the family.  ",1,IMDb,0,False,"the point is the journey, a journey that touches every member of the family.",0.0,1,True
+REV_1736,Nothing new there.  ,0,IMDb,1,True,nothing new there.,0.0,1,False
+REV_1778,The film has an ultra-cheap look to it.  ,0,IMDb,0,False,the film has an ultra-cheap look to it.,0.0,1,False
+REV_1779,The result is a film that just don't look right.  ,0,IMDb,1,True,the result is a film that just don't look right.,0.0,1,False
+REV_1790,This is an extraordinary film.  ,1,IMDb,0,False,this is an extraordinary film.,0.0,1,True
+REV_1836,It's very slow.  ,0,IMDb,0,False,it's very slow.,0.0,1,False
+REV_1877,You could drive a semi truck into these holes!  ,0,IMDb,0,False,you could drive a semi truck into these holes!,0.0,1,False
+REV_1906,"One of the most boring,pointless movies I have ever seen.  ",0,IMDb,0,False,"one of the most boring,pointless movies i have ever seen.",0.0,1,False
+REV_1965,"The writer, Gorman Bechard, undoubtedly did his homework because all references are industry and character-age appropriate.  ",1,IMDb,0,False,"the writer, gorman bechard, undoubtedly did his homework because all references are industry and character-age appropriate.",0.0,1,True
+REV_2012,Would not go back.,0,Yelp,1,True,would not go back.,0.0,1,False
+REV_2025,So they performed.,1,Yelp,0,False,so they performed.,0.0,1,True
+REV_2052,He came running after us when he realized my husband had left his sunglasses on the table.,1,Yelp,0,False,he came running after us when he realized my husband had left his sunglasses on the table.,0.0,1,True
+REV_2074,"It took over 30 min to get their milkshake, which was nothing more than chocolate milk.",0,Yelp,1,True,"it took over 30 min to get their milkshake, which was nothing more than chocolate milk.",0.0,1,False
+REV_2083,The turkey and roast beef were bland.,0,Yelp,0,False,the turkey and roast beef were bland.,0.0,1,False
+REV_2095,say bye bye to your tip lady!,0,Yelp,0,False,say bye bye to your tip lady!,0.0,1,False
+REV_2097,Will be back again!,1,Yelp,0,False,will be back again!,0.0,1,True
+REV_2121,I just don't know how this place managed to served the blandest food I have ever eaten when they are preparing Indian cuisine.,0,Yelp,1,True,i just don't know how this place managed to served the blandest food i have ever eaten when they are preparing indian cuisine.,0.0,1,False
+REV_2144,And the red curry had so much bamboo shoots and wasn't very tasty to me.,0,Yelp,1,True,and the red curry had so much bamboo shoots and wasn't very tasty to me.,0.0,1,False
+REV_2154,Crostini that came with the salad was stale.,0,Yelp,0,False,crostini that came with the salad was stale.,0.0,1,False
+REV_2162,I was seated immediately.,1,Yelp,0,False,i was seated immediately.,0.0,1,True
+REV_2209,Must have been an off night at this place.,0,Yelp,0,False,must have been an off night at this place.,0.0,1,False
+REV_2210,"The sides are delish - mixed mushrooms, yukon gold puree, white corn - beateous.",1,Yelp,0,False,"the sides are delish - mixed mushrooms, yukon gold puree, white corn - beateous.",0.0,1,True
+REV_2214,Won't go back.,0,Yelp,1,True,won't go back.,0.0,1,False
+REV_2246,-Drinks took close to 30 minutes to come out at one point.,0,Yelp,0,False,-drinks took close to 30 minutes to come out at one point.,0.0,1,False
+REV_2259,They know how to make them here.,1,Yelp,0,False,they know how to make them here.,0.0,1,True
+REV_2320,All the bread is made in-house!,1,Yelp,0,False,all the bread is made in-house!,0.0,1,True
+REV_2370,He deserves 5 stars.,1,Yelp,0,False,he deserves 5 stars.,0.0,1,True
+REV_2377,I took back my money and got outta there.,0,Yelp,0,False,i took back my money and got outta there.,0.0,1,False
+REV_2387,I will come back here every time I'm in Vegas.,1,Yelp,0,False,i will come back here every time i'm in vegas.,0.0,1,True
+REV_2419,First time going but I think I will quickly become a regular.,1,Yelp,0,False,first time going but i think i will quickly become a regular.,0.0,1,True
+REV_2422,"On the ground, right next to our table was a large, smeared, been-stepped-in-and-tracked-everywhere pile of green bird poop.",0,Yelp,0,False,"on the ground, right next to our table was a large, smeared, been-stepped-in-and-tracked-everywhere pile of green bird poop.",0.0,1,False
+REV_2423,"Furthermore, you can't even find hours of operation on the website!",0,Yelp,1,True,"furthermore, you can't even find hours of operation on the website!",0.0,1,False
+REV_2440,"If you're not familiar, check it out.",1,Yelp,1,True,"if you're not familiar, check it out.",0.0,1,True
+REV_2508,My gyro was basically lettuce only.,0,Yelp,0,False,my gyro was basically lettuce only.,0.0,1,False
+REV_2554,I guess maybe we went on an off night but it was disgraceful.,0,Yelp,0,False,i guess maybe we went on an off night but it was disgraceful.,0.0,1,False
+REV_2602,"We got sitting fairly fast, but, ended up waiting 40 minutes just to place our order, another 30 minutes before the food arrived.",0,Yelp,0,False,"we got sitting fairly fast, but, ended up waiting 40 minutes just to place our order, another 30 minutes before the food arrived.",0.0,1,False
+REV_2665,Eclectic selection.,1,Yelp,0,False,eclectic selection.,0.0,1,True
+REV_2698,I was mortified.,0,Yelp,0,False,i was mortified.,0.0,1,False
+REV_2699,"Needless to say, we will never be back here again.",0,Yelp,1,True,"needless to say, we will never be back here again.",0.0,1,False
+REV_2712,Not my thing.,0,Yelp,1,True,not my thing.,0.0,1,False
+REV_2731,"The food was barely lukewarm, so it must have been sitting waiting for the server to bring it out to us.",0,Yelp,1,True,"the food was barely lukewarm, so it must have been sitting waiting for the server to bring it out to us.",0.0,1,False
+REV_2742,It was way over fried.,0,Yelp,0,False,it was way over fried.,0.0,1,False
+REV_2770,* Both the Hot & Sour & the Egg Flower Soups were absolutely 5 Stars!,1,Yelp,0,False,* both the hot & sour & the egg flower soups were absolutely 5 stars!,0.0,1,True
+REV_2773,"the food is not tasty at all, not to say its ""real traditional Hunan style"".",0,Yelp,2,True,"the food is not tasty at all, not to say its ""real traditional hunan style"".",0.0,1,False
+REV_2776,Their frozen margaritas are WAY too sugary for my taste.,0,Yelp,0,False,their frozen margaritas are way too sugary for my taste.,0.0,1,False
+REV_2813,"This place is overpriced, not consistent with their boba, and it really is OVERPRICED!",0,Yelp,1,True,"this place is overpriced, not consistent with their boba, and it really is overpriced!",0.0,1,False
+REV_2856,My fella got the huevos rancheros and they didn't look too appealing.,0,Yelp,1,True,my fella got the huevos rancheros and they didn't look too appealing.,0.0,1,False
+REV_2859,I probably won't be coming back here.,0,Yelp,1,True,i probably won't be coming back here.,0.0,1,False
+REV_2942,Probably not in a hurry to go back.,0,Yelp,1,True,probably not in a hurry to go back.,0.0,1,False
+REV_2943,very slow at seating even with reservation.,0,Yelp,0,False,very slow at seating even with reservation.,0.0,1,False
+REV_2954,Con: spotty service.,0,Yelp,0,False,con: spotty service.,0.0,1,False
+REV_2976,What happened next was pretty....off putting.,0,Yelp,0,False,what happened next was pretty....off putting.,0.0,1,False
+REV_2993,A lady at the table next to us found a live green caterpillar In her salad.,0,Yelp,0,False,a lady at the table next to us found a live green caterpillar in her salad.,0.0,1,False

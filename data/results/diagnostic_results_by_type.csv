@@ -1,0 +1,4 @@
+﻿negation_type,n,VADER accuracy (%),DistilBERT accuracy (%),VADER flip rate (%),DistilBERT flip rate (%),VADER mean compound shift,DistilBERT mean P(pos) shift
+Direct Negation,10,40.0,100.0,50.0,50.0,-0.579,-0.489
+Negation of Negative Expressions,10,70.0,90.0,50.0,20.0,0.282,0.257
+Longer-Scope Negation,10,10.0,70.0,0.0,60.0,-0.037,-0.2

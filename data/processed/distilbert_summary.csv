@@ -1,0 +1,10 @@
+﻿Metric,Value
+Model,distilbert-base-uncased-finetuned-sst-2-english
+transformers version,5.19.0
+Device,cpu
+Total Reviews,606
+Predicted Positive,301
+Predicted Negative,305
+Mean Confidence,0.9915
+Low-Confidence Predictions (< 0.6),1
+Truncated Reviews,0

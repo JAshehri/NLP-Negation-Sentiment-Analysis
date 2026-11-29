@@ -1,0 +1,60 @@
+{
+  "n_reviews": 606,
+  "vader_error_rate_pct": 21.78,
+  "distilbert_error_rate_pct": 7.92,
+  "vader_false_positives": 124,
+  "vader_false_negatives": 8,
+  "distilbert_false_positives": 21,
+  "distilbert_false_negatives": 27,
+  "agreement_counts": {
+    "Both correct": 443,
+    "Only VADER correct": 31,
+    "Only DistilBERT correct": 115,
+    "Both wrong": 17
+  },
+  "mcnemar_p_value": 1.487063749093395e-12,
+  "vader_zero_score_reviews": 120,
+  "vader_zero_score_error_share_pct": 59.8,
+  "error_rate_with_negation_pct": {
+    "VADER": 34.06,
+    "DistilBERT": 13.04
+  },
+  "error_rate_without_negation_pct": {
+    "VADER": 18.16,
+    "DistilBERT": 6.41
+  },
+  "diagnostic_label_status": "APPROVED gold labels",
+  "diagnostic_accuracy_overall_pct": {
+    "VADER": 40.0,
+    "DistilBERT": 86.7
+  },
+  "diagnostic_accuracy_by_type_pct": {
+    "Direct Negation": {
+      "VADER": 40.0,
+      "DistilBERT": 100.0
+    },
+    "Negation of Negative Expressions": {
+      "VADER": 70.0,
+      "DistilBERT": 90.0
+    },
+    "Longer-Scope Negation": {
+      "VADER": 10.0,
+      "DistilBERT": 70.0
+    }
+  },
+  "diagnostic_flip_rate_by_type_pct": {
+    "Direct Negation": {
+      "VADER": 50.0,
+      "DistilBERT": 50.0
+    },
+    "Negation of Negative Expressions": {
+      "VADER": 50.0,
+      "DistilBERT": 20.0
+    },
+    "Longer-Scope Negation": {
+      "VADER": 0.0,
+      "DistilBERT": 60.0
+    }
+  },
+  "uci_type_annotations_available": true
+}

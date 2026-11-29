@@ -1,0 +1,6 @@
+﻿Feature,All reviews (%),VADER errors (%),VADER ratio,DistilBERT errors (%),DistilBERT ratio
+Contains negation cue,22.8,35.6,1.56,37.5,1.64
+"Contains contrast marker (but, however, ...)",9.6,9.1,0.95,18.8,1.95
+No VADER lexicon sentiment (compound = 0),19.8,59.8,3.02,33.3,1.68
+Very short (≤ 4 words),18.3,12.1,0.66,2.1,0.11
+Long (≥ 25 words),5.3,6.1,1.14,4.2,0.79

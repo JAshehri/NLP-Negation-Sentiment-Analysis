@@ -1,0 +1,8 @@
+Check,Count
+Total reviews,3000
+Missing review texts,0
+Empty review texts,0
+Missing / invalid labels,0
+Extra exact-text duplicates,17
+Extra text-label duplicates,17
+Texts with conflicting labels,0

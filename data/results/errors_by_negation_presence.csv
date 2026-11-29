@@ -1,0 +1,7 @@
+﻿Negation,Gold label,Reviews,VADER error rate (%),DistilBERT error rate (%)
+Negation cue,All,138,34.06,13.04
+Negation cue,Negative,103,43.69,8.74
+Negation cue,Positive,35,5.71,25.71
+No negation cue,All,468,18.16,6.41
+No negation cue,Negative,196,40.31,6.12
+No negation cue,Positive,272,2.21,6.62
